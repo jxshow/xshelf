@@ -2,19 +2,19 @@
 
 在线浏览（分类筛选、全文搜索）：**https://jxshow.github.io/xshelf/**
 
-共 **271** 条书签，最后更新：2026-11-29 09:11（Asia/Shanghai）
+共 **278** 条书签，最后更新：2026-11-30 09:11（Asia/Shanghai）
 
 这个文件由 `scripts/gen_list.py` 生成，不要手改。
 
 ## 目录
 
 - [视频动效](#cat-0) — 80 条
-- [模型动态](#cat-1) — 54 条
+- [模型动态](#cat-1) — 55 条
 - [其他](#cat-2) — 31 条
 - [Agent工具](#cat-3) — 28 条
 - [起号变现](#cat-4) — 27 条
-- [行业观察](#cat-5) — 21 条
-- [开源项目](#cat-6) — 17 条
+- [开源项目](#cat-5) — 22 条
+- [行业观察](#cat-6) — 22 条
 - [提示词创作](#cat-7) — 13 条
 
 <a id="cat-0"></a>
@@ -184,8 +184,10 @@
 
 <a id="cat-1"></a>
 
-## 模型动态（54）
+## 模型动态（55）
 
+- **[Astra做出海上浮动花园](https://x.com/thebuggeddev/status/2126980183030911474)** — 作者展示 GPT-6.2 Astra 做出的海上浮动花园网页，称模型会主动建议后续提示词，并对有人说它差表示不解。  
+  @thebuggeddev · 2026-11-29
 - **[Astra六小时搭出3D机器人城](https://x.com/FinanceYF5/status/2124742017267691984)** — Anshu 用 28 个 Astra 子 Agent 在 6 小时内从零搭出一座可探索的机器人城市，作者认为 Astra 6.2 在 3D 建模和游戏开发上被低估。  
   @FinanceYF5 · 2026-11-23
 - **[Neon单图做出机械狗物理引擎](https://x.com/thebuggeddev/status/2123170821250400282)** — 作者只给 Gemini 4 Neon 一张带轨道炮的机器狗图片，就让它用 Three.js WebGPU 搭出含 240Hz 刚体物理、四腿力学和步态循环的生物力学引擎，并觉得比 Gemini 4 Carbon 更快。  
@@ -299,6 +301,8 @@
 
 ## 其他（31）
 
+- **[鲸鱼表演各国中枪](https://x.com/wul0123/status/2126593895740182976)** — 作者配视频，用鲸鱼形象表演“各国中枪”段子。  
+  @wul0123 · 2026-11-28
 - **[作者尝试新的画面风格](https://x.com/Rainandust/status/2125106463127535791)** — 作者分享一次新的画面风格尝试，帖内主要是图片，没有更多文字说明。  
   @Rainandust · 2026-11-24
 - **[起大早赶晚集](https://x.com/Vindicatorn/status/2122582274910883996)** — 作者配图吐槽“起大早赶晚集”，文字很短，具体对象需看图。  
@@ -307,8 +311,6 @@
   @realNyarime · 2026-11-16
 - **[配图询问推友都在哪些区域](https://x.com/Qiyaqiyoo/status/2118612680923840887)** — 作者发了一张配图，调侃自己还在给房东打工，同时向推友打听现在大家都分布在哪些区域。  
   @Qiyaqiyoo · 2026-11-06
-- **[一组图看Cosplay圈近况](https://x.com/blackout_kr/status/2118262290726420622)** — 作者用一组图片展示当前Cosplay圈的近况，正文只有一句韩文说明，没有展开更多细节。  
-  @blackout\_kr · 2026-11-05
 - **[土区苹果内购或能低价开Ultra](https://x.com/Mashiro_0619/status/2117596257447555084)** — 作者声称土区Apple订阅里仍有未下架的历史促销，可用约410元开通Google AI Ultra 20X，并提醒这条路径可能随时被修。  
   @Mashiro\_0619 · 2026-11-03
 - **[他把已知技术组合做出意外效果](https://x.com/BeamManP/status/2117518092972724326)** — 作者用日文写道，虽然只是把已知技术组合在一起，但自己可能做出了意想不到的东西，并附上了演示画面。  
@@ -484,8 +486,59 @@
 
 <a id="cat-5"></a>
 
-## 行业观察（21）
+## 开源项目（22）
 
+- **[13个仓库凑齐视频工作室](https://x.com/wuyi_ai/status/2126874540378558602)** — 整理 13 个开源仓库，覆盖视频拆解、提示词、动效、生成、编排和导出，称可以零成本搭起一套视频工作室工具链。  
+  @wuyi\_ai · 2026-11-29
+- **[16个免费视频剪辑仓库](https://x.com/Y0urDumble/status/2126764498581131625)** — 盘点 16 个免费 GitHub 仓库，覆盖动效、3D、AI 视频和渲染，称接入 Opus 5.5 后可完成动画、三维、生成到导出 MP4 的剪辑流程。  
+  @Y0urDumble · 2026-11-29
+- **[Astra做浏览器无限摩托游](https://x.com/robinstetic/status/2126729338997580212)** — 介绍用 GPT-6.2 Astra 和 three.js 做的浏览器无限摩托骑行，通过视差和鱼眼镜头让道路看起来没有尽头，并开源了所用技能。  
+  @robinstetic · 2026-11-29
+- **[15个仓库做出不像AI的动画](https://x.com/woodxbt/status/2126674130615312458)** — 盘点 15 个 GitHub 仓库，覆盖涂鸦循环、纸艺、风格、去背景和放大等环节，供 Fable 5.2 用户做出不像 AI 生成的动画。  
+  @woodxbt · 2026-11-28
+- **[开源多平台视频下载器Captae](https://x.com/solllin/status/2126583398101897672)** — 介绍开源视频下载器 Captae，支持 YouTube、B 站、X、抖音、TikTok 和 Instagram 无损下载，可入库、离线转写，并接入本地 Agent 做剪辑整理。  
+  @solllin · 2026-11-28
+- **[14个免费仓库搭运动设计工作室](https://x.com/okapi_fukugyo/status/2125013131554660780)** — 作者整理 anime.js、Three.js、Remotion、Blender 等 14 个免费仓库，称配合 Muse 就能覆盖动画、3D、AI 视频和声音，无需订阅 After Effects。  
+  @okapi\_fukugyo · 2026-11-24
+- **[OpenMotion上线DeepSeek](https://x.com/tuturetom/status/2123367688655483114)** — 介绍 OpenMotion 开源插件已上线 DeepSeek Harness，可在 DeepSeek 里制作接近 Opus 5.5、Fable 5.2 和 Gemini 4 Neon 水平的动效视频，并内置 300 多个品牌模板和 152 种设计风格。  
+  @tuturetom · 2026-11-19
+- **[开源定格动画lemo-animi](https://x.com/lemomo_ai/status/2123038832815907084)** — 开源 Skill lemo-animi 可让 Codex 或 Claude 根据一句话自动完成故事、分镜、生图、逐格动画、配乐拟音和审片，并提供八种材质风格样片。  
+  @lemomo\_ai · 2026-11-18
+- **[美团开源数字人视频1.6](https://x.com/songguoxiansen/status/2122601486039560552)** — 美团开源 LongCat-Video-Avatar-1.6，改进唇形动画，可生成超过 10 分钟的视频并保持人物一致性，同时加快端到端推理。  
+  @songguoxiansen · 2026-11-17
+- **[开源GPT图像红包封面Skill](https://x.com/VaneAILab/status/2122600531369902123)** — 开源 GPT Image 2.6 红包封面 Skill，内置 36 种风格，可用自己的照片或宠物生成专属封面，并支持导出前预览。  
+  @VaneAILab · 2026-11-17
+- **[Claude视频剪辑14个开源工具](https://x.com/plusxbt/status/2122312123183235554)** — 盘点14个开源仓库和技能，让Claude Code在离线时也能完成剪辑、字幕、调色和渲染。  
+  @plusxbt · 2026-11-16
+- **[开源麦田多平台运营工作台](https://x.com/czzzzzzJ_/status/2122266042491642027)** — 作者开源「麦田」工作台和发布助手，用于在七个平台分发内容、盯数据和复盘，并说明国内平台需手动点发布。  
+  @czzzzzzJ\_ · 2026-11-16
+- **[社区一周放出多个破甲开源项目](https://x.com/mingzi206/status/2119478638219555130)** — 作者整理了近期社区出现的多个开源破甲和绕过项目，覆盖自动提示词流水线、Harness解禁、拦截续跑和无审查接口等，并给出了仓库地址。  
+  @mingzi206 · 2026-11-09
+- **[Craft Anything一周破万星](https://x.com/yyyole/status/2118382578881470928)** — 开源项目Craft Anything上线不到一周就拿到约1.4万Star，可以把网站、App甚至游戏逆向分析后再用AI重建，并集成了大量分析和验证工具。  
+  @yyyole · 2026-11-06
+- **[rea-video能拆解爆款视频做法](https://x.com/grgerwcwetwet/status/2118308946259874095)** — 开源项目rea-video可以把视频逐镜头拆开，判断是实拍、AI还是代码渲染，并反推运镜、提示词和复刻方案，适合做短视频和AI广告的人研究。  
+  @grgerwcwetwet · 2026-11-05
+- **[开源了用手势控制的游戏工具包](https://x.com/MeticulAi/status/2117474458671689995)** — 作者开源了一套工具包：给AI一个链接，就能做出可用网络摄像头、用手势控制的小游戏，并展示了自己做的15个例子。  
+  @MeticulAi · 2026-11-03
+- **[开源项目能在光盘上刻出图片](https://x.com/Gorden_Sun/status/2117443166588854354)** — 作者介绍GitHub项目DiscImageStudio：在刻录光盘数据的同时，利用刻录轨道在盘面上画出可见图片。  
+  @Gorden\_Sun · 2026-11-03
+- **[花数月做的项目被免费开源了](https://x.com/servasyy_ai/status/2115367292200722674)** — 作者对有人把做了几个月的项目免费开源表示感谢，并给出GitHub仓库tongjiang-lab供继续研究。  
+  @servasyy\_ai · 2026-10-28
+- **[开源一套AI实时直播主播搭法](https://x.com/GaryAIytb/status/2112422551150620733)** — 作者发文称自己也搭了一套类似抖音上那种可实时互动的AI美女主播，并已开源；正文只有文章链接，细节需看原文。  
+  @GaryAIytb · 2026-10-20
+- **[开源手绘视频工具怎么装到Codex](https://x.com/leo_xiaolei/status/2109982650199060818)** — 刘老板介绍开源手绘视频工具sweety-handdraw-video，并写了在Codex中的安装与使用教程；正文只有文章链接。  
+  @leo\_xiaolei · 2026-10-13
+- **[月活百万的AIHOT正式开源](https://x.com/Khazix0918/status/2104729499070079003)** — 卡兹克把月活百万的AI热点站AIHOT正式开源，连采集、评分、聚簇和生产环境提示词能公开的都放了出来，希望其他人改成自己行业的版本。  
+  @Khazix0918 · 2026-09-29
+- **[开源工具可去掉AI图的暗水印](https://x.com/blocksboy/status/2063133258133745981)** — 作者介绍GitHub项目Remove-AI-Watermarks，称它能处理明水印和暗水印，用来解释为什么有些看起来没水印的AI图仍会被平台识别。  
+  @blocksboy · 2026-06-06
+
+<a id="cat-6"></a>
+
+## 行业观察（22）
+
+- **[中文网友回应有多恨Dario](https://x.com/jauneclaude/status/2126931481138483557)** — 引用中文网友视频，用“这支箭会带着你发现一些很真实的事情”来回应“你有多恨 Dario”这个问题。  
+  @jauneclaude · 2026-11-29
 - **[探问GPT代充如何赚钱](https://x.com/Juzi6869/status/2126466105283600637)** — 作者追问 ChatGPT Plus 代充的源头价为何能低至 108 元，以及渠道如何还能留出利润。  
   @Juzi6869 · 2026-11-28
 - **[Shikhar加入fal任创意工程师](https://x.com/xikhar/status/2124960045544927524)** — 作者宣布自己加入 fal，担任创意工程师一职。  
@@ -528,45 +581,6 @@
   @lifesinger · 2026-09-29
 - **[上层Agent在变，沙箱需求一直在](https://x.com/zzxwill/status/2104784482704457784)** — 一位沙箱从业者回顾从浏览器多租户、代码执行到持久化沙箱的需求变化，认为无论上层Agent怎么换代，基础设施这把铲子都还在。  
   @zzxwill · 2026-09-29
-
-<a id="cat-6"></a>
-
-## 开源项目（17）
-
-- **[14个免费仓库搭运动设计工作室](https://x.com/okapi_fukugyo/status/2125013131554660780)** — 作者整理 anime.js、Three.js、Remotion、Blender 等 14 个免费仓库，称配合 Muse 就能覆盖动画、3D、AI 视频和声音，无需订阅 After Effects。  
-  @okapi\_fukugyo · 2026-11-24
-- **[OpenMotion上线DeepSeek](https://x.com/tuturetom/status/2123367688655483114)** — 介绍 OpenMotion 开源插件已上线 DeepSeek Harness，可在 DeepSeek 里制作接近 Opus 5.5、Fable 5.2 和 Gemini 4 Neon 水平的动效视频，并内置 300 多个品牌模板和 152 种设计风格。  
-  @tuturetom · 2026-11-19
-- **[开源定格动画lemo-animi](https://x.com/lemomo_ai/status/2123038832815907084)** — 开源 Skill lemo-animi 可让 Codex 或 Claude 根据一句话自动完成故事、分镜、生图、逐格动画、配乐拟音和审片，并提供八种材质风格样片。  
-  @lemomo\_ai · 2026-11-18
-- **[美团开源数字人视频1.6](https://x.com/songguoxiansen/status/2122601486039560552)** — 美团开源 LongCat-Video-Avatar-1.6，改进唇形动画，可生成超过 10 分钟的视频并保持人物一致性，同时加快端到端推理。  
-  @songguoxiansen · 2026-11-17
-- **[开源GPT图像红包封面Skill](https://x.com/VaneAILab/status/2122600531369902123)** — 开源 GPT Image 2.6 红包封面 Skill，内置 36 种风格，可用自己的照片或宠物生成专属封面，并支持导出前预览。  
-  @VaneAILab · 2026-11-17
-- **[Claude视频剪辑14个开源工具](https://x.com/plusxbt/status/2122312123183235554)** — 盘点14个开源仓库和技能，让Claude Code在离线时也能完成剪辑、字幕、调色和渲染。  
-  @plusxbt · 2026-11-16
-- **[开源麦田多平台运营工作台](https://x.com/czzzzzzJ_/status/2122266042491642027)** — 作者开源「麦田」工作台和发布助手，用于在七个平台分发内容、盯数据和复盘，并说明国内平台需手动点发布。  
-  @czzzzzzJ\_ · 2026-11-16
-- **[社区一周放出多个破甲开源项目](https://x.com/mingzi206/status/2119478638219555130)** — 作者整理了近期社区出现的多个开源破甲和绕过项目，覆盖自动提示词流水线、Harness解禁、拦截续跑和无审查接口等，并给出了仓库地址。  
-  @mingzi206 · 2026-11-09
-- **[Craft Anything一周破万星](https://x.com/yyyole/status/2118382578881470928)** — 开源项目Craft Anything上线不到一周就拿到约1.4万Star，可以把网站、App甚至游戏逆向分析后再用AI重建，并集成了大量分析和验证工具。  
-  @yyyole · 2026-11-06
-- **[rea-video能拆解爆款视频做法](https://x.com/grgerwcwetwet/status/2118308946259874095)** — 开源项目rea-video可以把视频逐镜头拆开，判断是实拍、AI还是代码渲染，并反推运镜、提示词和复刻方案，适合做短视频和AI广告的人研究。  
-  @grgerwcwetwet · 2026-11-05
-- **[开源了用手势控制的游戏工具包](https://x.com/MeticulAi/status/2117474458671689995)** — 作者开源了一套工具包：给AI一个链接，就能做出可用网络摄像头、用手势控制的小游戏，并展示了自己做的15个例子。  
-  @MeticulAi · 2026-11-03
-- **[开源项目能在光盘上刻出图片](https://x.com/Gorden_Sun/status/2117443166588854354)** — 作者介绍GitHub项目DiscImageStudio：在刻录光盘数据的同时，利用刻录轨道在盘面上画出可见图片。  
-  @Gorden\_Sun · 2026-11-03
-- **[花数月做的项目被免费开源了](https://x.com/servasyy_ai/status/2115367292200722674)** — 作者对有人把做了几个月的项目免费开源表示感谢，并给出GitHub仓库tongjiang-lab供继续研究。  
-  @servasyy\_ai · 2026-10-28
-- **[开源一套AI实时直播主播搭法](https://x.com/GaryAIytb/status/2112422551150620733)** — 作者发文称自己也搭了一套类似抖音上那种可实时互动的AI美女主播，并已开源；正文只有文章链接，细节需看原文。  
-  @GaryAIytb · 2026-10-20
-- **[开源手绘视频工具怎么装到Codex](https://x.com/leo_xiaolei/status/2109982650199060818)** — 刘老板介绍开源手绘视频工具sweety-handdraw-video，并写了在Codex中的安装与使用教程；正文只有文章链接。  
-  @leo\_xiaolei · 2026-10-13
-- **[月活百万的AIHOT正式开源](https://x.com/Khazix0918/status/2104729499070079003)** — 卡兹克把月活百万的AI热点站AIHOT正式开源，连采集、评分、聚簇和生产环境提示词能公开的都放了出来，希望其他人改成自己行业的版本。  
-  @Khazix0918 · 2026-09-29
-- **[开源工具可去掉AI图的暗水印](https://x.com/blocksboy/status/2063133258133745981)** — 作者介绍GitHub项目Remove-AI-Watermarks，称它能处理明水印和暗水印，用来解释为什么有些看起来没水印的AI图仍会被平台识别。  
-  @blocksboy · 2026-06-06
 
 <a id="cat-7"></a>
 

@@ -1,5 +1,31 @@
 [
  {
+  "id": "2128829087271797029",
+  "url": "https://x.com/AndyL5cc/status/2128829087271797029",
+  "title": "用Opus5.5做中国宣传片",
+  "summary": "作者用 Opus 5.5 做了一版关于中国的宣传片，并配视频展示效果。",
+  "category": "视频动效",
+  "created_at": "2026-12-04T12:29:40.000Z",
+  "author_username": "AndyL5cc",
+  "author_name": "Andy L",
+  "text": "用 Opus5.5 做了一版关于中国的宣传片 「[图片/视频]」",
+  "first_seen_at": "2026-12-06",
+  "bookmarked_order": 0
+ },
+ {
+  "id": "2128695691161784381",
+  "url": "https://x.com/Rainandust/status/2128695691161784381",
+  "title": "Astra6.2打磨出丝滑3D",
+  "summary": "作者用 6.2 Astra 打磨两三轮，做出了运镜丝滑的 3D 效果，并配视频展示。",
+  "category": "视频动效",
+  "created_at": "2026-12-04T03:39:36.000Z",
+  "author_username": "Rainandust",
+  "author_name": "寻辰沐雨",
+  "text": "我就这么不停的许愿😆\n\n6.2Astra在3d方面，是真的擅长！！\n\n打磨了两三轮，终于达到了这种丝滑的感觉！！ 「[图片/视频]」",
+  "first_seen_at": "2026-12-06",
+  "bookmarked_order": 1
+ },
+ {
   "id": "2127971451253018759",
   "url": "https://x.com/dotey/status/2127971451253018759",
   "title": "Antigravity封号可找人求助",
@@ -10,7 +36,7 @@
   "author_name": "宝玉",
   "text": "因为 Antigravity 被封号的可以私信试试 https://twitter.com/PatrickToulme/status/2127961134330184051",
   "first_seen_at": "2026-12-03",
-  "bookmarked_order": 0
+  "bookmarked_order": 2
  },
  {
   "id": "2127801895653953550",
@@ -23,7 +49,7 @@
   "author_name": "Line",
   "text": "这应该是世界上唯一一家可以提供试用一天且质保封号 Claude 的供应商了\n\n敢质保封号，敢提供一天试用。\n\n除此之外，再无别家。\n\n一流商人的价值，是提供市场上没有的东西，非你不可。 「[图片/视频]」",
   "first_seen_at": "2026-12-03",
-  "bookmarked_order": 1
+  "bookmarked_order": 3
  },
  {
   "id": "2127702539001081978",
@@ -36,7 +62,7 @@
   "author_name": "Density | AI 魔法师",
   "text": "卧槽，这画面你敢信是一段提示词一次直出（One-shot）的？！🤯\n\n只用一段提示词，零手工建模、零分镜剪辑，直接生成的《名侦探柯南》25 秒一镜到底 3D 立体折纸动画。\n\n看看这纸艺质感、街区立体弹出物理、丝滑的夜间推拉运镜，连纸张翻折和滑板音效都全自动对上了——放以前怎么也得是专业动画团队磨好几周的工程量。\n\n现在一个人做高完成度 3D 动漫短片的门槛，真被 AI 彻底打穿了 👇",
   "first_seen_at": "2026-12-03",
-  "bookmarked_order": 2
+  "bookmarked_order": 4
  },
  {
   "id": "2128021486338494662",
@@ -49,7 +75,7 @@
   "author_name": "Paidax",
   "text": "昨天看到@yetone 老师的摇圣杯，太有趣了，跟着做一个摇骰子的 「[图片/视频]」",
   "first_seen_at": "2026-12-03",
-  "bookmarked_order": 3
+  "bookmarked_order": 5
  },
  {
   "id": "2127959453257564555",
@@ -62,7 +88,7 @@
   "author_name": "xilo",
   "text": "第一时间用上 @laowangbabababa 老王哥的工作台了 haha，等我给朋友们试试水。 「[图片/视频]」",
   "first_seen_at": "2026-12-03",
-  "bookmarked_order": 4
+  "bookmarked_order": 6
  },
  {
   "id": "2127862827880771719",
@@ -75,7 +101,7 @@
   "author_name": "wood",
   "text": "I make videos nobody can tell came from AI, these 16 GitHub repos are my secret\n\nthis is f*cking gold for Fable 5.2 and Opus 5.5 users\n\nEdits. Design. Launches. Explainers. 3D. Taste.\n\nvideo-use → dump raw clips, get a finished edit back\nhttp://github.com/browser-use/video-use\n\nscarlet → a video editor your agent runs for you\nhttp://github.com/Forward-Future/scarlet\n\ncinetic → launch films straight from code\nhttp://github.com/Leonxlnx/cinetic\n\nMotion Canvas → explainers you type out, no drawing\nhttp://github.com/motion-canvas/motion-canvas\n\nExcalidraw → quick sketches your agent can build on\nhttp://github.com/excalidraw/excalidraw\n\nunslop → AI-looking screens, redesigned to feel human\nhttp://github.com/heydamir/unslop\n\nOpen Design → your own AI design studio, no subscription\nhttp://github.com/nexu-io/open-design\n\nImpeccable → spots what's off before your viewers do\nhttp://github.com/pbakaus/impeccable\n\nTaste Skill → gives your agent a real sense of style\nhttp://github.com/Leonxlnx/taste-skill\n\nHallmark → keeps every frame looking human-made\nhttp://github.com/Nutlope/hallmark\n\nThree.js → 3D shots straight from a web page\nhttp://github.com/mrdoob/three.js\n\nBlender MCP → Claude does the heavy 3D lifting in Blender\nhttp://github.com/ahujasid/mcp-for-blender\n\nHyperFrames → simple HTML, turned into smooth video\nhttp://github.com/heygen-com/hyperframes\n\nRemotion → turn React code into a finished video\nhttp://github.com/remotion-dev/remotion\n\nRemotion Skills → official video tricks your agent picks up fast\nhttp://github.com/remotion-dev/skills\n\nFFmpeg → the final export, ready for any feed\nhttp://github.com/FFmpeg/FFmpeg\n\nSketch → shoot → edit → polish → post.\n\nBookmark this, then the guide below shows how to make videos nobody can tell came from AI ↓",
   "first_seen_at": "2026-12-03",
-  "bookmarked_order": 5
+  "bookmarked_order": 7
  },
  {
   "id": "2121502422770348237",
@@ -88,7 +114,7 @@
   "author_name": "赵纯想",
   "text": "这就是 8 路 Agent 活剥 T3 Code 的样子，看着真让人孩儿怕。 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 6
+  "bookmarked_order": 8
  },
  {
   "id": "2126866486484443364",
@@ -101,7 +127,7 @@
   "author_name": "王长川",
   "text": "真的被震惊了！！！\n\n郑州电商帮有一个20多人的公司\n\n用这个AI 全自动短视频剪辑合成工具\n\n在视频号上做短视频带货，卖书籍赚佣金\n\n搞了500多个视频号账号，一天发3000个视频\n\n月入佣金接近100万，纯自然流！！！\n\n想做短视频带货的，不用买任何课程\n\n把这个15万star的开源工具学会，足够了！！！\n\n特别适合玩矩阵的 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 7
+  "bookmarked_order": 9
  },
  {
   "id": "2127022257004499286",
@@ -114,7 +140,7 @@
   "author_name": "Panthaa / Yohan Bensemhoun",
   "text": "Le type a développé un rêve de gosse mdr 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 8
+  "bookmarked_order": 10
  },
  {
   "id": "2127122514673643933",
@@ -127,7 +153,7 @@
   "author_name": "Ken W",
   "text": "把底座再做好看点，不要太贵，take my money。🥹 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 9
+  "bookmarked_order": 11
  },
  {
   "id": "2126999813715894391",
@@ -140,7 +166,7 @@
   "author_name": "Himanshu Hingorani",
   "text": "Your AI isn't bad at design. It has just never seen good design.  \n\nI've tested 100+ vibe coding resources this year. These are the 3 I actually kept, grouped by what you're stuck on.  \n\nBookmark this 🔖\n\n→ http://scrolltide.co - Over 600 prompts for creating sites with 3D elements and scroll animations. It's literally copy, paste it into your AI, and let it do the work\n\n→ http://scrolltide.co/components - Over 200 ready-to-use UI components for your projects without having to reinvent the wheel\n\n→ http://scrolltide.co/shaders - Over 200 animated shaders to use in your hero sections, available as code, video, or image\n\nBookmark this post, you'll need it someday lol",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 10
+  "bookmarked_order": 12
  },
  {
   "id": "2126969745127923957",
@@ -153,7 +179,7 @@
   "author_name": "Techy Being",
   "text": "A Mobile Game btw 💀 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 11
+  "bookmarked_order": 13
  },
  {
   "id": "2127051476904063206",
@@ -166,7 +192,7 @@
   "author_name": "Ainthropos",
   "text": "OPUS 5.6 BUILT THIS WHOLE WORLD IN 2 HOURS !!!!!!!!!!!\n\nI DON't THINK YOU UNDERSTAND!!!!!\n\nOPUS 5.6 BUILT THIS WHOLE WORLD FROM SCRATCH (!!!!!!)  IN 2 HOURS !!!!!!!!!!\n\nALL CODE !!!!!\nZERO EXTERRNAL ASSETS !!!!!!!\n\n2 HOURS !!!\n\n1% of my weekly usage !!! 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 12
+  "bookmarked_order": 14
  },
  {
   "id": "2127054490423767175",
@@ -179,7 +205,7 @@
   "author_name": "Chetaslua",
   "text": "Astra 6.2 has taste, but you have to make sure it thinks of some sort of scientific task.\n\nIf you ask it to make a motion video, it will make slop.\n\nIf you ask it to write its own Python/GL renderer, make a video, and show a few motion designs, it will go bonkers and show you how 「[图片/视频]」 https://twitter.com/chetaslua/status/2126972154621440211",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 13
+  "bookmarked_order": 15
  },
  {
   "id": "2127185310090219567",
@@ -192,7 +218,7 @@
   "author_name": "Viktor Oddy",
   "text": "If you design with AI, save this post.\n\n1. http://motionsites.ai → 900+ prompts for 3D and scroll-based websites. Paste into Claude, ship.\n\n2. http://studio.motionsites.ai → build and edit the whole site in your browser, no setup\n\n3. http://godly.website → the best award-level websites, updated constantly\n\n4. http://land-book.com → landing page inspiration, sorted by industry\n\n5. http://fontinlogo.com → find the fonts real brands use\n\nYou don't need all 5. Start with #1.",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 14
+  "bookmarked_order": 16
  },
  {
   "id": "2126956832837276132",
@@ -205,7 +231,7 @@
   "author_name": "永雏塔菲",
   "text": "中国高收入 AI 每天下班日常 belike... 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 15
+  "bookmarked_order": 17
  },
  {
   "id": "2126975557086646617",
@@ -218,7 +244,7 @@
   "author_name": "AYi",
   "text": "有个老哥用 Claude Opus 5.5 跑出了这段真实膝关节实时动画，顺手还带火了一套从手机捕捉到 3D 仿真的 7 款开源工具箱。以前以为只有高校实验室和三甲骨科才能做膝关节 3D 运动学与软骨压力仿真，现在用几款免费开源工具加两台手机摄像头就能跑通，\n\n结合 Claude Opus 5.5 刚刚跑出的 0 到 90 度膝关节实时运动学动画，生物力学分析的门槛正在被快速拉平。\n\n想做膝关节运动学分析、深蹲动作评估或康复追踪，根本不用花大价钱买专业动捕设备，以及物理治疗师、运动教练、骨科学生和生物力学爱好者，\n按 GitHub 星标从 3.7 万排到 280 多星，这 7 个免费开源项目直接帮你打通从手机拍摄到软骨压力仿真的全链路。\n从 3.7 万星的实时姿态识别到 280 多星的软骨有限元求解器，按 GitHub 星标从高到低排好了。\n最近有开发者直接用 Claude Opus 5.5 跑出了一段真实膝关节运动学实时动画，从 0 度屈曲到 90 度全程还原：股骨在胫骨上向后滚动，内侧 7 毫米、外侧 12.6 毫米，半月板随之滑动，髌骨沉入髌骨沟，屈膝 90 度时接触面积增至约 6 平方厘米，伸膝最后 20 度内旋紧并锁定。\n以前做这类运动学分析和组织仿真，高度依赖昂贵的实验室光学动捕设备和商业软件，现在靠下面这 7 个开源仓库，就能从普通手机拍摄一路做到 3D 关节仿真：\n1️⃣ MediaPipe（3.7 万星）：实时关键点捕捉，用任何手机或摄像头就能获取全身关键点，几秒内直接算出膝关节角度\n2️⃣ MMPose（6800 星）：研究级姿态估计工具箱，也是主流实时模型 RTMPose 背后的核心引擎\n3️⃣ DeepLabCut（4800 星）：无标记点精准追踪，不需要在身上贴反光标记点，只要手动标注任意目标位置就能持续追踪，从实验鼠到运动员膝盖都能用\n4️⃣ 3D Slicer（2000 星）：医学影像三维重建，直接以 3D 方式打开膝关节 MRI 或 CT 影像，分割出软骨和半月板并导出 3D 打印模型\n5️⃣ Pose2Sim（800 多星）：低成本 3D 动作捕捉，只需 2 台以上普通手机摄像头，无需标记点就能在 OpenSim 里算出实验室级别的 3D 关节角度\n6️⃣ Sports2D（345 星）：单视频屈曲曲线分析，导入一段普通运动视频，直接生成电子表格里的膝关节屈曲角度曲线，特别适合深蹲动作评估和康复训练追踪\n7️⃣ FEBio（280 多星）：生物力学有限元求解器，专门针对软骨、半月板和韧带建模，用来模拟关节内部的接触压力分布\n客观来看，开源工具虽然把数据采集和仿真的入门门槛打了下来，但医疗康复评估和临床诊断对精度要求极高，\n\n手机单目或双目拍摄的结果只能用于日常训练参考和教学演示，不能直接替代医院影像和专业医师判断。\n\n硬件和软件的壁垒正在被开源社区一层层拆掉，真正决定分析深度的，是你对人体运动学原理的理解。\n\n这 7 个项目的 GitHub 仓库入口和上手路径对照整理在一楼了，需要搭建运动分析或康复评估工作流的直接去取。 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 16
+  "bookmarked_order": 18
  },
  {
   "id": "2126954405337690428",
@@ -231,7 +257,7 @@
   "author_name": "VoxelKei",
   "text": "3DGS物質化計画新作。以前の非実在人物3DGSをいかにリアルに作るかチャレンジで作ったデータを現実世界へ持ってきました。いい仕上がりだ！CrystaAIのプリント技術によりアクリル樹脂の中に直接3Dプリントされています。Thank you! @Crysta_AI 「[图片/视频]」",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 17
+  "bookmarked_order": 19
  },
  {
   "id": "2127268272043381186",
@@ -244,7 +270,7 @@
   "author_name": "Kin",
   "text": "认真读了几遍，这篇绝对是 Agent 时代必读 的长文。\n\n万万没想到，Anthropic 内部工程师对人性的理解竟然这么深。\n\n原本以为是在吹牛逼，看完后发现居然都是真知灼见，还是赶紧收藏了。 https://twitter.com/addyosmani/status/2117512471930167377",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 18
+  "bookmarked_order": 20
  },
  {
   "id": "2127050139194073507",
@@ -257,7 +283,7 @@
   "author_name": "MaxFan",
   "text": "我用GPT-6.2Astra满血版直出3D小镇建模 \n\n纯代码一轮制作，无blender及其他 「[图片/视频]」 https://twitter.com/mmaxfan/status/2123310073170780638",
   "first_seen_at": "2026-12-01",
-  "bookmarked_order": 19
+  "bookmarked_order": 21
  },
  {
   "id": "2126764498581131625",
@@ -270,7 +296,7 @@
   "author_name": "Dumble",
   "text": "I've become a GOD in video editing, these 16 free GitHub repos are the reason why...\n\nplug them into Opus 5.5 and you can animate, build 3D, generate video and render the final MP4.\n\nMOTION\nGSAP → pro timelines and easing for every move\nhttp://github.com/greensock/GSAP\nMotion → springs and layout animation for React\nhttp://github.com/motiondivision/motion\nanime.js → light, fast animation engine\nhttp://github.com/juliangarnier/anime\nTheatre.js → a keyframe editor right in the browser\nhttp://github.com/theatre-js/theatre\n\n3D\nThree.js → real 3D in any browser tab\nhttp://github.com/mrdoob/three.js\nReact Three Fiber → Three.js scenes written as React\nhttp://github.com/pmndrs/react-three-fiber\nBlender MCP → Claude builds whole 3D scenes in Blender\nhttp://github.com/ahujasid/mcp-for-blender\nBabylon.js → a full 3D game engine for the web\nhttp://github.com/BabylonJS/Babylon.js\n\nAI VIDEO\nComfyUI → node graphs that generate images and video\nhttp://github.com/Comfy-Org/ComfyUI\nWan 2.1 → open video model, a prompt in, a clip out\nhttp://github.com/Wan-Video/Wan2.1\nHunyuanVideo → open model for cinematic video clips\nhttp://github.com/Tencent-Hunyuan/HunyuanVideo\nLTX-Video → fast video generation, near real time\nhttp://github.com/Lightricks/LTX-Video\n\nRENDER\nRemotion → build videos like you build a website\nhttp://github.com/remotion-dev/remotion\nHyperFrames → HTML compositions rendered to MP4\nhttp://github.com/heygen-com/hyperframes\nMotion Canvas → animated explainers written in code\nhttp://github.com/motion-canvas/motion-canvas\nFFmpeg → encodes the final frames into a clean MP4\nhttp://github.com/FFmpeg/FFmpeg\n\n810K+ GitHub stars combined. all free.\n\nbookmark this and build your first editing agent using the guide below ↓",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 20
+  "bookmarked_order": 22
  },
  {
   "id": "2126593895740182976",
@@ -283,7 +309,7 @@
   "author_name": "Luminas",
   "text": "🐋表演一个各国中枪 「[图片/视频]」",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 21
+  "bookmarked_order": 23
  },
  {
   "id": "2126874540378558602",
@@ -296,7 +322,7 @@
   "author_name": "五一同学",
   "text": "这简直是一个金矿！！!\n\n13 个仓库，把视频工作室的家底都凑齐了👇\n\n01｜Rea-Video\n刷到牛逼的视频，交给它逐镜头拆解，整理参考提示词和制作方案。\nhttps://github.com/JuneYaooo/rea-video\n\n02｜Awesome Opus 5.5 Videos\nAI 视频案例和提示词合集，没思路时来翻作业。\nhttps://github.com/yihui-dev/awesome-opus5-5-videos\n\n03｜Lemo-Opuscar\n研究怎么用代码做出不同的电影视觉风格。\nhttps://github.com/lemomo-ai/lemo-opuscar\n\n04｜EffectCraft\n动效、视觉特效，给画面加点狠活。\nhttps://github.com/storytold/effectcraft\n\n05｜PixelFX\n复古像素特效，做游戏感、故障风画面可以翻翻。\nhttps://github.com/patch-gg/pixelfx\n\n06｜ComfyUI\n搭自己的 AI 图像生成工作流，把角色、背景等素材准备好。\nhttps://github.com/Comfy-Org/ComfyUI\n\n07｜Remotion\n用 React 编排画面、字幕和音轨，把代码渲染成视频。\nhttps://github.com/remotion-dev/remotion\n\n08｜Remotion Skills\n给 Agent 配上 Remotion 视频制作技能。\nhttps://github.com/remotion-dev/skills\n\n09｜HyperFrames\n用 HTML 编排动画，再渲染成视频。\nhttps://github.com/heygen-com/hyperframes\n\n10｜Three.js\n3D 场景、灯光、镜头运动，给画面撑起空间感。\nhttps://github.com/mrdoob/three.js\n\n11｜GSAP\n文字飞入、元素弹跳、转场衔接，动画节奏靠它安排。\nhttps://github.com/greensock/GSAP\n\n12｜Blender MCP\n让 Agent 连接 Blender，辅助操作 3D 场景。\nhttps://github.com/ahujasid/mcp-for-blender\n\n13｜FFmpeg\n合成、转码、压缩、导出，最后收尾。\nhttps://github.com/FFmpeg/FFmpeg\n\n从「这视频怎么做的」，到「我也动手做一条」，工具已经摆在这了。\n\n99 种电影质感，244 个特效，703 条提示词，总共 0 美元。",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 22
+  "bookmarked_order": 24
  },
  {
   "id": "2126583398101897672",
@@ -309,7 +335,7 @@
   "author_name": "Sol",
   "text": "我做了世界上最好的视频下载器\n\nYouTube / B 站 / X / 抖音 / TikTok / INS 全部支持无损下载，支持 B 站选 P、直播随时录\n\n自动进本地素材库，本机离线转文稿，搜一句台词就能找回视频\n\n支持一键接入本地Agent，一句话帮你下载整理视频\n\n剪片段、拼接、换音轨、烧字幕，一站搞定\n\n​macOS (Apple 芯片) / Windows / Linux 全平台支持\n\n​GitHub 仓库：https://github.com/sol1560/Captae",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 23
+  "bookmarked_order": 25
  },
  {
   "id": "2126980183030911474",
@@ -322,7 +348,7 @@
   "author_name": "The Bugged Dev",
   "text": "Wait, WHAT... this is what GPT 6.2 Astra can actually do 🤯\n\nI honestly didn't expect it to be THIS good, specially when it started suggesting its own prompts for further iterations.\n\nAnd people are calling this a bad model? What am I missing? \n\nhttps://tidehouse-floating-garden.thebuggeddev.chatgpt.site/ 「[图片/视频]」 https://twitter.com/thebuggeddev/status/2124109788883853698",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 24
+  "bookmarked_order": 26
  },
  {
   "id": "2126931481138483557",
@@ -335,7 +361,7 @@
   "author_name": "Jean-Claude",
   "text": "\"How much do you hate Dario?\"\n\nChinese netizens: https://twitter.com/Xanderwow_A/status/2126905041303085304",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 25
+  "bookmarked_order": 27
  },
  {
   "id": "2126729338997580212",
@@ -348,7 +374,7 @@
   "author_name": "robin.",
   "text": "🚨 ESTO ES UNA P*TA JOYA: \nUN VIAJE EN MOTO INFINITO QUE SE ABRE EN EL NAVEGADOR.\n\nHECHO CON GPT-6.2 ASTRA\n\nLo ha montado en three.js con dos trucos de cámara, paralaje y ojo de pez, para que parezca que la carretera no se acaba nunca.\n\nY ha dejado gratis en GitHub las dos skills que usó, para que puedas hacer lo mismo con tu IA 👇\n 「[图片/视频]」",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 26
+  "bookmarked_order": 28
  },
  {
   "id": "2126674130615312458",
@@ -361,7 +387,7 @@
   "author_name": "wood",
   "text": "I make animations that don't look like AI, these 15 GitHub repos are my secret\n\na f*cking goldmine for every Fable 5.2 fan\n\nLoops. Paper. Styles. Cutouts. Upscale. Taste.\n\nanidoodle → doodles and loops that draw themselves\nhttp://github.com/alexgreensh/anidoodle\n\npapercraft → pop-up paper scenes that fold open\nhttp://github.com/xikhar/papercraft\n\nExcalidraw → quick hand-drawn plans for every scene\nhttp://github.com/excalidraw/excalidraw\n\nmg-styles-15 → 15 animation styles in one place\nhttp://github.com/Vincentwei1021/mg-styles-15\n\nLottie → tiny After Effects files that play anywhere\nhttp://github.com/airbnb/lottie-web\n\nrembg → removes any background in one click\nhttp://github.com/danielgatis/rembg\n\nReal-ESRGAN → makes blurry clips sharp again\nhttp://github.com/xinntao/Real-ESRGAN\n\nunslop → AI-looking screens, redesigned to feel human\nhttp://github.com/heydamir/unslop\n\nHallmark → keeps your work from looking generated\nhttp://github.com/Nutlope/hallmark\n\nOpen Design → a free design studio you fully own\nhttp://github.com/nexu-io/open-design\n\nComfyUI → make images and clips by connecting blocks\nhttp://github.com/Comfy-Org/ComfyUI\n\nThree.js → 3D you can open in one click\nhttp://github.com/mrdoob/three.js\n\nBlender MCP → Claude builds whole 3D scenes in Blender\nhttp://github.com/ahujasid/mcp-for-blender\n\nHyperFrames → ask Claude to make or remake any video\nhttp://github.com/heygen-com/hyperframes\n\nRemotion → turn code into finished videos\nhttp://github.com/remotion-dev/remotion\n\nDraw → animate → style → clean → post.\n\nBookmark this, then the guide below shows how to make animations nobody can call AI ↓",
   "first_seen_at": "2026-11-30",
-  "bookmarked_order": 27
+  "bookmarked_order": 29
  },
  {
   "id": "2126466105283600637",
@@ -374,7 +400,7 @@
   "author_name": "Auren丨橘子潇🍊",
   "text": "一直很好奇，GPT 代充到底怎么赚钱？🤔\n\n听说 ChatGPT Plus 源头价已经打到 108 元了！\n\n官方 140 多，源头只要 108，还能留出利润。\n\n这背后到底是什么渠道？\n\n有没有做代充的老哥，出来透露一下内幕？😂",
   "first_seen_at": "2026-11-29",
-  "bookmarked_order": 28
+  "bookmarked_order": 30
  },
  {
   "id": "2124960045544927524",
@@ -387,7 +413,7 @@
   "author_name": "Shikhar",
   "text": "Excited to share that I'm joining @fal as a creative engineer! 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 29
+  "bookmarked_order": 31
  },
  {
   "id": "2124840250346553642",
@@ -400,7 +426,7 @@
   "author_name": "Density | AI 魔法师",
   "text": "Gemini 4 Neon 审美彻底杀疯了🤯\n\n纯代码在浏览器里搓出《塞尔达：时之笛》立体纸艺动画，连纸张切边和景深都是实时算出来的。\n\n作者还把整套玩法开源成了 Skill，主流 AI 编程工具全通用。\n\n一键安装命令放评论区了👇 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 30
+  "bookmarked_order": 32
  },
  {
   "id": "2117853896580456514",
@@ -413,7 +439,7 @@
   "author_name": "Kin",
   "text": "https://x.com/i/article/2117830497229492224",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 31
+  "bookmarked_order": 33
  },
  {
   "id": "2123831156823236951",
@@ -426,7 +452,7 @@
   "author_name": "Alan不讲AI｜AI出海",
   "text": "从0到1，我用grok bot搭建我的X运营工作流 https://x.com/i/article/2123710073880895488",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 32
+  "bookmarked_order": 34
  },
  {
   "id": "2125106463127535791",
@@ -439,7 +465,7 @@
   "author_name": "寻辰沐雨",
   "text": "尝试新的风格 😋 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 33
+  "bookmarked_order": 35
  },
  {
   "id": "2123038832815907084",
@@ -452,7 +478,7 @@
   "author_name": "Lemomo",
   "text": "https://x.com/i/article/2123010321782853632",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 34
+  "bookmarked_order": 36
  },
  {
   "id": "2033335447896957264",
@@ -465,7 +491,7 @@
   "author_name": "鱼总聊AI",
   "text": "圈友做 AI Web 出海一年多，没想到已经单月做到 40000美金收入。\n\n他的这个帖子太值得大家好好看看，价值千金（美金）\n\n我也不得不佩服他的强大的探索能力和持之以恒的耐心。\n\n我自己认真看完了他的这个复盘，最大的感受不是“赚得多”，而是他跑通了一套普通出海人也能执行参考的方法。 https://twitter.com/watreejane/status/2033326447432237058",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 35
+  "bookmarked_order": 37
  },
  {
   "id": "2118173426980720665",
@@ -478,7 +504,7 @@
   "author_name": "铁锤人",
   "text": "https://x.com/i/article/2117989658714079232",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 36
+  "bookmarked_order": 38
  },
  {
   "id": "2125013131554660780",
@@ -491,7 +517,7 @@
   "author_name": "おかぴ🦒⚡️｜AIニュース解説",
   "text": "After Effectsに強敵が現れた。\n\nMuse＋無料のGitHubリポジトリ14個で、モーションスタジオがまるごとそろう。\n\nアニメ、3D、AI動画、音まで全部0円↓\n\n01 anime.js → よく見るなめらかなサイトの動きを支えるアニメエンジン\nhttps://github.com/juliangarnier/anime\n\n02 react-spring → 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 37
+  "bookmarked_order": 39
  },
  {
   "id": "2124906320424014310",
@@ -504,7 +530,7 @@
   "author_name": "Viktor Oddy",
   "text": "3 websites every vibe coder should bookmark:\n\n→ https://motionsites.ai\nOver 900 prompts for 3D and scroll-based website. Copy one, paste it into your AI, and ship a site that doesn't look like AI slop.\n\n→ https://motionsites.ai/backgrounds\n700+ jaw-dropping animated backgrounds for your 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 38
+  "bookmarked_order": 40
  },
  {
   "id": "2124742017267691984",
@@ -517,7 +543,7 @@
   "author_name": "AI Will",
   "text": "Astra 6.2 做 3D 游戏，可能真的被低估了。🤖\n\nAnshu 分享了一个很夸张的案例：28 个 Astra 子 Agent，用 6 小时，从零搭出一座可以探索的机器人城市。\n\n他也提前说明了，6.2 模型确实有不少槽点，但在3D 建模和游戏开发这件事上，表现是真的强。 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 39
+  "bookmarked_order": 41
  },
  {
   "id": "2124509161639788720",
@@ -530,7 +556,7 @@
   "author_name": "Ryo",
   "text": "字节有一个赚外快的数据标注兼职平台，叫 Xpert 社区，具体工作就是给 AI 出题，给 AI 批改作业打分等。项目涵盖财务、建筑、电商、金融、医疗、供应链、英语、媒体等各大领域。门槛必须是本科学历，需要提交简历做学历认证通过。单价每小时 60~600 元不等，收入因人而异。 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 40
+  "bookmarked_order": 42
  },
  {
   "id": "2124714808779972850",
@@ -543,7 +569,7 @@
   "author_name": "观默",
   "text": "建议直接抄作业！全新顶级 UI微交互动效合集（第 4 期）⚡️\n\n当物理法则遇上极简美学，每一次点击都有了生命：\nPaper Plane / Swipe Confirm / Download Ring / Checklist...\n\n丝滑的缓动轨迹 + 极具巧思的动态隐喻，每一帧都自带呼吸感\n\n好产品的灵魂，就栖居在这些转瞬即逝的微光里 ✨ 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 41
+  "bookmarked_order": 43
  },
  {
   "id": "2124761775585505695",
@@ -556,7 +582,7 @@
   "author_name": "AI Will",
   "text": "Astra 配合一个 SVG + 3D Design Skill，竟然做出了这么有童话感的交互场景。✨\n\n开发者 John Lindquist 分享了自己制作的作品，最让他惊喜的是动画细节：\n\n鸟儿自然飞翔、小船在水面漂浮、角色缓缓行走，每个动作都与绘本般的场景氛围融合得很好。\n\n而且不是预录视频，可以直接在浏览器里体验。 「[图片/视频]」",
   "first_seen_at": "2026-11-25",
-  "bookmarked_order": 42
+  "bookmarked_order": 44
  },
  {
   "id": "2124501786333679663",
@@ -569,7 +595,7 @@
   "author_name": "jgy",
   "text": "当 AI 公司创始人成为替身使者，身后的 AI 娘就是他们的替身——\n\n资金、算力、科研、数据、生态、开放，六维面板全部展开。\n\n你们觉得谁才是 AI 圈的最强替身使者？👀\n\n#AIart 「[图片/视频]」",
   "first_seen_at": "2026-11-24",
-  "bookmarked_order": 43
+  "bookmarked_order": 45
  },
  {
   "id": "2124408136366964950",
@@ -582,7 +608,7 @@
   "author_name": "Hongyan",
   "text": "我说实话，腾讯小马哥最大失误是，还想玩不见兔子不撒鹰，等AI格局明朗直接提钱收购，结果想错了。腾讯基因是这么的，联众火了搞QQ游戏，泡泡堂火了搞QQ堂，跑跑卡丁车火了搞QQ飞车，一堆工具软件全被QQ版致敬挤死原创。直到3Q大战踢铁板，，此后不敢明抄改控股收购，从抄到买，核心还是后发制人：等别人验证模式，成功后，再用手上巨量流量和资金，完成收割。十五年躺赢，让腾讯养成了固定思维：别人能做的，我不用自己做；别人做出来的，我花钱就能买。于是，它放弃了搜索攻坚、放弃了电商死磕、放弃了短视频博弈、放弃了底层技术自研。遇到新赛道，第一反应从\"我们怎么做\"，变成了\"我们投谁\"。\n\n可这招到AI上彻底失效。时间不等人啊，那时候的小马哥是咋说的？2023年股东大会上，马化腾谈AI时的关键词是“不着急”。“我们最开始以为这是互联网十年不遇的机会，但越想越觉得，这是几百年不遇的、类似发明电的工业革命一样的机遇。”他同时强调，不急于把半成品拿出来展示，“对于工业革命来讲，早一个月把电灯泡拿出来，在长的时间跨度上看不那么重要”，并批评一些公司“太急了，感觉是为了提振股价”。这套“等底层扎实、等应用拐点”的策略，直接决定了腾讯的起跑位置。2023年底混元大模型发布，晚于文心一言、通义千问和豆包；元宝App直到2024年年中才上线，且长期未投入资源推广。\n\nQuestMobile数据显示，2025年初元宝月活仅275万，在AIGC应用中排名第九。马化腾在今年初的公司年会上对此有明确复盘，腾讯在AI上“动作慢了”，直到2024年底，元宝和混元才转入云与智慧产业事业群（CSIG），开始正式做产品。转折点来自DeepSeek。2025年初元宝率先接入DeepSeek-R1，一周内日均活跃用户增长10倍，随后配合大规模投流，下载量一度登顶苹果应用商店免费榜。但这条捷径同时暴露了自研的空心化。据财新报道，那一阶段不少用户打开元宝，为的是使用DeepSeek而非混元，自研模型在自己的产品里成了配角。这次借力也让腾讯看清了一件事，外部开源模型可以快速带来用户，却无法支撑模型与产品之间的协同迭代，自研能力终究绕不过去。二季度，腾讯资本开支飙升至528亿元，同比暴增176%，单季资本开支占收入比重达到25.8%，创下历史极值。更刺眼的是自由现金流，当季录得-138亿元，这是2005年以来腾讯单季自由现金流首次转负。\n\n三年前马化腾说，早一个月拿出电灯泡并不重要；三年后，他的公司要求所有人“马上反馈，马上决策，马上行动”一来一去，还是让人唏嘘。外界总在讨论腾讯的增长瓶颈、业务危机、AI短板，这都是表象。腾讯真正的绝症，从来不是业务见顶、监管受限、竞争加剧，而是企业精神的彻底凋亡。它不再是一家探索未来、突破边界的科技公司，而是一家依托存量垄断资源，极致收割时代红利的商业食利者。",
   "first_seen_at": "2026-11-24",
-  "bookmarked_order": 44
+  "bookmarked_order": 46
  },
  {
   "id": "2124707258760306865",
@@ -595,7 +621,7 @@
   "author_name": "知一",
   "text": "卧槽，阿里 Qwen 团队发生了什么？😱\n\n怎么外媒都在传正在发生大规模人员离职事件？？？ 「[图片/视频]」",
   "first_seen_at": "2026-11-24",
-  "bookmarked_order": 45
+  "bookmarked_order": 47
  },
  {
   "id": "2124344622327689338",
@@ -608,7 +634,7 @@
   "author_name": "こだま | AI 使いたがりおじさん",
   "text": "やばばば！！ColabでBlender描画したあとgemini-omni-1.2-flashで動画生成した！！すべてAntigravity内で完結したわ！！ 「[图片/视频]」 https://twitter.com/kodama_aiojisan/status/2124305836755595463",
   "first_seen_at": "2026-11-23",
-  "bookmarked_order": 46
+  "bookmarked_order": 48
  },
  {
   "id": "2124179786880971042",
@@ -621,7 +647,7 @@
   "author_name": "风无向🦅",
   "text": "专制国家的AI   VS 民主国家的AI 「[图片/视频]」",
   "first_seen_at": "2026-11-23",
-  "bookmarked_order": 47
+  "bookmarked_order": 49
  },
  {
   "id": "2117106676381958456",
@@ -634,7 +660,7 @@
   "author_name": "溺心海·Aven",
   "text": "长期高强度用 Codex 的朋友，大概率会踩两个大坑 \n\n坑 1：疯狂占硬盘，硬盘空间越用越少！ \n\n问题表现：软件会不停生成日志文件，文件越变越大，偷偷吃掉电脑存储空间 复制这段发给 Codex 自动处理：\n \n帮我检测 codex",
   "first_seen_at": "2026-11-23",
-  "bookmarked_order": 48
+  "bookmarked_order": 50
  },
  {
   "id": "2123314493874975190",
@@ -647,7 +673,7 @@
   "author_name": "小梦梦",
   "text": "我去！！AI 动画这么卷了？？？\n\n这东西我搓不出来啊！AE 可以卸载了😱\n\n提示词在评论区👇 「[图片/视频]」",
   "first_seen_at": "2026-11-21",
-  "bookmarked_order": 49
+  "bookmarked_order": 51
  },
  {
   "id": "2123170821250400282",
@@ -660,7 +686,7 @@
   "author_name": "The Bugged Dev",
   "text": "Damn, Google's Gemini 4 Neon is actually more insane than you can think \n\nI gave it ONE image of a robotic dog with a railgun and simply asked it to build it in 3D. No detailed instructions about physics or animation.\n\nAnd it ended up building an entire biomechanics engine using Three.js WebGPU.\n\n240Hz rigid-body physics, 4-leg ground reaction forces, 3D inverse kinematics, realistic walk/trot/gallop cycles, dynamic spine bending, and even recoil-responsive head and tail physics.\n\nThe amount of engineering it figured out is crazy. Also it felt super fast than Gemini 4 Carbon",
   "first_seen_at": "2026-11-21",
-  "bookmarked_order": 50
+  "bookmarked_order": 52
  },
  {
   "id": "2123367688655483114",
@@ -673,7 +699,7 @@
   "author_name": "Tom Huang",
   "text": "DeepSeek做视频能力史诗级加强！\n\nOpenMotion开源插件现已上线DeepSeek Harness，现在你可以在DeepSeek里面做出媲美Opus 5.5, fable 5.2和gemini 4 neon级别的动效视频了！内置300+顶尖品牌视频模版，152+设计风格。\n\n这回DeepSeek Video AGI真的来了！效果看这里👇 「[图片/视频]」 https://twitter.com/Tuola0205/status/2123362270139109827",
   "first_seen_at": "2026-11-21",
-  "bookmarked_order": 51
+  "bookmarked_order": 53
  },
  {
   "id": "2123372939005612425",
@@ -686,7 +712,7 @@
   "author_name": "CyberVillain | 赛博好人",
   "text": "Gemini 4 Neon果然没有让我失望啊！\n\n第一次用它来做视频！\n\n不到三分钟，比我还快！\n\n这成片效果和出片效率简直了！ 「[图片/视频]」",
   "first_seen_at": "2026-11-21",
-  "bookmarked_order": 52
+  "bookmarked_order": 54
  },
  {
   "id": "2122910168098730290",
@@ -699,7 +725,7 @@
   "author_name": "James Malsawm",
   "text": "GPT-6.2 Astra is an INSANE leap over GPT-6 Astra. It's scary how much it has improved.\n\nOpenAI is officially back!\n\nby the way - $10/$50 vs $8/$40\n\nis this upgrade worth it? 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 53
+  "bookmarked_order": 55
  },
  {
   "id": "2122600531369902123",
@@ -712,7 +738,7 @@
   "author_name": "不叫韦恩",
   "text": "GPT image 2.6 红包封面 Skill 已开源！！！\n马上过年了，红包封面别再花钱买了\n内置 36 种风格，随便挑人人都能上手！！！\n自己的照片、家里的猫都能做成专属封面\n还能先看发出去的红包长啥样，满意再导出\n不用会设计，说一句想要啥就行\n地址：https://github.com/VaneAi888/vane-gpt-image-skills\n效果在下面👇 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 54
+  "bookmarked_order": 56
  },
  {
   "id": "2122613376455168258",
@@ -725,7 +751,7 @@
   "author_name": "サイバー環状線",
   "text": "DeepSeek 被集美冲塔事件全过程 belike： 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 55
+  "bookmarked_order": 57
  },
  {
   "id": "2122581321696641195",
@@ -738,7 +764,7 @@
   "author_name": "小小东",
   "text": "教一个诀窍：\n如何拥有N个高质量谷歌账号\n\n用我网络开源方案后\n\n可 轻松注册一个Gmail新号\n\n做好所有安全手段就好\n能做的都做好\n\n比如双重密钥，辅助邮箱验证之类的\n\n如果要你扫码\n你老号在相同手机网络下\n活跃看看youtube 用用Gmail 十分钟左右就好了\n\n从来不买谷歌账号\n\n其次方案，中国电话，可以用来绑定Gmail\n中国手机号，完全可以的\n不要听别人乱说\n\n此外，有空就多注册几个谷歌，养着\n这几年\n我不知不觉养了60个谷歌账号了\n\n一个国内手机号间隔一段\n还可以继续\n\n反正我把注册谷歌账号\n当作消遣\n甚至，有时候Claude缺个账号\n就临时捏个谷歌账号\n直接会员\n\n在我这里：\n从来没有谷歌新号不适合Claude的说法\n我甚至觉得新鲜的\n只要安全手段做好后\n更好，更美！我更爱用！巨爱用。\n\n我坚决不沾买来的Gmail账号\n在我这里，注册一个谷歌账号是基操中的基操 \n\n我开源的网络方案教程：\nhttps://vps.xiaoxiaodong.ai/faq/\n\n后续更多细节，我会补充在评论区\n比如如何管理这么多账号\n\n如下图片来自小小东提示词库 ↓ 「[图片/视频]」 https://twitter.com/xiaoxiaodong/status/2108873683494478141",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 56
+  "bookmarked_order": 58
  },
  {
   "id": "2122815524124152216",
@@ -751,7 +777,7 @@
   "author_name": "AmirMušić",
   "text": "GPT-6.2 Astra vs Claude Fable 5.2\n\nI asked both models to create and animate the same 3D model using my Blender on my RTX 4070 laptop\n\n→ Modelling: \nFable's model looks way worse, though the movement logic looks a bit better. \n→ Render: \nI like Fable's output a bit more (not much though)\n\nTokens\n→ Astra: 3.5M tokens, 26K output\n→ Fable: 21.2M tokens, 236K output\n\nAPI cost (approx):\n→ Astra: ~3.12$\n→ Fable: ~19$\n\n/ 98% of Fable's tokens are cached context (re-read on every step)\n/ 236K output went into code - every PCB, actuator etc. is procedural (+ additional checks)\nIt spent way more tokens on the result I'd refuse even on the first still frame (as this hand looks awful)\n\nFull picture: \nAstra is faster and it's just cheaper by its logic (sent me its draft before building the whole system)\n\nImportant:\nI ran a 2nd iteration on Astra, and its 2 sessions cost me 31,3M tokens total. So, the gap between their iterations isn't that huge anymore. \n\nFunny thing - 2nd iteration in Astra made the render quality better and the animation - a complete trash.. 「[图片/视频]」 https://twitter.com/AmirMushich/status/2122790354781192518",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 57
+  "bookmarked_order": 59
  },
  {
   "id": "2122873940402163823",
@@ -764,7 +790,7 @@
   "author_name": "QianRay",
   "text": "我泥🐎！！！\n\nGPT-6.2 Astra真的变态\n\n你敢信？这只孔雀居然是用 SVG 代码画出来的！\n羽毛、纹理、细节，精细得离谱！\n\n@grok 给你机会夸一下 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 58
+  "bookmarked_order": 60
  },
  {
   "id": "2122622794496188831",
@@ -777,7 +803,7 @@
   "author_name": "AI Will",
   "text": "Grok Bot 这波有点帅🏎️🔥\n\n“每个车手，都需要自己的团队。” 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 59
+  "bookmarked_order": 61
  },
  {
   "id": "2122639483371991547",
@@ -790,7 +816,7 @@
   "author_name": "袁袁",
   "text": "时代的发展太快了\n\n中国三巨头已经迭代👍 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 60
+  "bookmarked_order": 62
  },
  {
   "id": "2122601486039560552",
@@ -803,7 +829,7 @@
   "author_name": "松果先森",
   "text": "刚刚，美团开源了最新数字人技术\n\nLongCat-Video-Avatar-1.6\n\n相比上一代1.5做的一些重要改进：\n1、更自然稳定的唇部动画。\n2、视频时长超过10分钟，也能保持视觉质量、人物身份一致性等。\n3、更快的端到端推理。\n\nhttps://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 61
+  "bookmarked_order": 63
  },
  {
   "id": "2122582274910883996",
@@ -816,7 +842,7 @@
   "author_name": "Vindicator",
   "text": "起大早赶晚集 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 62
+  "bookmarked_order": 64
  },
  {
   "id": "2122692624062755202",
@@ -829,7 +855,7 @@
   "author_name": "AIGC白膜",
   "text": "太极拳武术白膜视频生成示范——\n\n上为垫白膜视频写提示词生成后的效果，\n下为原白膜视频。\n\n该提示词如下： 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 63
+  "bookmarked_order": 65
  },
  {
   "id": "2122750124543926515",
@@ -842,7 +868,7 @@
   "author_name": "OpenAI",
   "text": "Some of you have been asking very politely. Some of you have just been asking.\n\nGPT-6.2 Astra and Sol are now available.\n\nSuper efficient and built to perform where it counts—the real world.\n\nhttps://openai.com/index/introducing-gpt-6-2-astra-sol 「[图片/视频]」",
   "first_seen_at": "2026-11-19",
-  "bookmarked_order": 64
+  "bookmarked_order": 66
  },
  {
   "id": "2122312123183235554",
@@ -855,7 +881,7 @@
   "author_name": "plusxbt",
   "text": "HOLY F*CK, a full video editing room for Claude Code in 14 repos\n\n14 skills and tools that cut your video while you're away from the laptop, 160K+ stars combined, every link checked\n\nWatch. Cut. Caption. Grade. Render.\n\n01 video-use → raw clips in, final.mp4 out\nhttps://github.com/browser-use/video-use\n\n02 ffmpeg-skill → 42 local FFmpeg tools, no cloud\nhttps://github.com/kajisho5/ffmpeg-skill\n\n03 Claude Eyes → agents that watch your footage\nhttps://github.com/moritzkremb/claude-eyes\n\n04 WhisperX → word-level timestamps and speakers\nhttps://github.com/m-bain/whisperX\n\n05 Silero VAD → finds where speech starts and stops\nhttps://github.com/snakers4/silero-vad\n\n06 auto-editor → cuts every silent gap automatically\nhttps://github.com/WyattBlue/auto-editor\n\n07 PySceneDetect → finds scene cuts and transitions\nhttps://github.com/Breakthrough/PySceneDetect\n\n08 editly → a whole edit in one spec file\nhttps://github.com/mifi/editly\n\n09 OpenTimelineIO → open interchange for timelines\nhttps://github.com/AcademySoftwareFoundation/OpenTimelineIO\n\n10 DaVinci Resolve MCP → Claude controls Resolve Studio\nhttps://github.com/samuelgursky/davinci-resolve-mcp\n\n11 Uncut → macOS editor with Claude Code inside\nhttps://github.com/blazejkustra/uncut\n\n12 Yap Studio → agent cuts dead air, adds B-roll\nhttps://github.com/cathrynlavery/yap-studio\n\n13 Take One → one line in, a launch video out\nhttps://github.com/talsiach/take-one\n\n14 FFmpeg → the engine under almost every tool here\nhttps://github.com/FFmpeg/FFmpeg\n\nFootage → silence cut → word timing → scene cuts → grade → render\n\nBookmark this. How Opus 5.5 turned motion design into a writing skill, layer by layer, in the article below ↓",
   "first_seen_at": "2026-11-18",
-  "bookmarked_order": 65
+  "bookmarked_order": 67
  },
  {
   "id": "2122295240858177788",
@@ -868,7 +894,7 @@
   "author_name": "Salman",
   "text": "I made anime Ocean in Blender 3D 「[图片/视频]」",
   "first_seen_at": "2026-11-18",
-  "bookmarked_order": 66
+  "bookmarked_order": 68
  },
  {
   "id": "2122266042491642027",
@@ -881,7 +907,7 @@
   "author_name": "麦当mdldm",
   "text": "https://x.com/i/article/2121892496200343552",
   "first_seen_at": "2026-11-18",
-  "bookmarked_order": 67
+  "bookmarked_order": 69
  },
  {
   "id": "2122194551938891902",
@@ -894,7 +920,7 @@
   "author_name": "AI/ML API",
   "text": "Qwen 4 Max BEAT Opus 5.5 at Toy Story voxels while being 11x cheaper 🚀\n\n@Alibaba_Qwen's Qwen 4 Max re-created the Toy Story scene in 3D voxels for $6.53 compared to $72.28 for Opus 5.5\n\nRun both models via API -&gt; https://aimlapi.com 「[图片/视频]」 https://twitter.com/Alibaba_Qwen/status/2122148127520289151",
   "first_seen_at": "2026-11-18",
-  "bookmarked_order": 68
+  "bookmarked_order": 70
  },
  {
   "id": "2122163779471569261",
@@ -907,7 +933,7 @@
   "author_name": "とある / ago",
   "text": "ジャンル/秒数：Web広告モーショングラフィックス（架空のコーヒー定期便「BEANS」）/15秒\n制作：Claude Opus5.5+blender\n概要：好みに合わせて選んだコーヒー豆が、一粒ずつ降りそそぎ、焙煎の深さを変えながら、毎月届く箱へ。フィルターを通り、一杯のコーヒーが注がれるまでの流れを表現しました。 「[图片/视频]」",
   "first_seen_at": "2026-11-18",
-  "bookmarked_order": 69
+  "bookmarked_order": 71
  },
  {
   "id": "2122275752184012944",
@@ -920,7 +946,7 @@
   "author_name": "奶昔🥤",
   "text": "大妈，你这不叫解决问题，我分手都没有那么难过过 「[图片/视频]」 https://twitter.com/realNyarime/status/2122193843479249193",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 70
+  "bookmarked_order": 72
  },
  {
   "id": "2122314743407104239",
@@ -933,7 +959,7 @@
   "author_name": "Joker",
   "text": "不懂就问\n真的有人把DeepSeek当聊天搭子吗？\n这得多寂寞啊 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 71
+  "bookmarked_order": 73
  },
  {
   "id": "2122022172604686619",
@@ -946,7 +972,7 @@
   "author_name": "Nora",
   "text": "绷不住了！！！🤣\n\n有人提出 Claude 防封号终极方案：\n\n直接去非洲布隆迪雇个真人！\n据说月均工资才133元，\n比折腾 VPS 还便宜！\n\n达里奥看着后台陷入了沉思……\n\n布隆迪突然冒出一群 \nClaude Max $200 订阅用户！\n\n卧槽，瓦坎达真的存在？！😳",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 72
+  "bookmarked_order": 74
  },
  {
   "id": "2122188679728996491",
@@ -959,7 +985,7 @@
   "author_name": "Vincent",
   "text": "没想到，DeepSeek 网页端和 App 这波限额，激起的反弹比想象中还大。\n\n翻了一圈评论，发现这次不只是重度用户在抱怨算力不足、对话长度缩水、文件读取受限，还有一批把 AI 当作长期陪伴、情感寄托的用户也坐不住了。\n\n有人聊了大半年甚至一整年，积累了大量共同记忆，结果一次更新就要重新开对话，原来的上下文、熟悉感全没了。甚至聊着聊着，突然弹出一句「您好，请您换个话题聊吧」。\n\n这已经不只是一个工具好不好用的问题了。\n\n看来 DeepSeek 这次的限额，意外触碰到了不少特殊用户群体的核心需求。对他们来说，AI 不只是一个回答问题的工具，而是一个已经融入日常生活的存在。\n\n算力不够可以理解，但用户的使用习惯和情感预期，也不是说改就能改的。",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 73
+  "bookmarked_order": 75
  },
  {
   "id": "2122272729886003690",
@@ -972,7 +998,7 @@
   "author_name": "王财神",
   "text": "炸锅了。。。\n \n字节Seedance负责人曾妍：97年，29岁，4-2职级，年薪千万。\n\n校招5年封神，扛下2000亿参数大模型。\n \n看着软萌，下手极狠。\n\nAI时代，年轻人已经站上牌桌，而很多人连筹码都没了。 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 74
+  "bookmarked_order": 76
  },
  {
   "id": "2122275682407403768",
@@ -985,7 +1011,7 @@
   "author_name": "赵纯想",
   "text": "新葡京 Harness ，Best Harness 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 75
+  "bookmarked_order": 77
  },
  {
   "id": "2122262270818595322",
@@ -998,7 +1024,7 @@
   "author_name": "Kxians",
   "text": "DeepSeek 这次的遭遇，我看着真有点不是滋味，一个全球顶尖的 AI 模型，免费开放给所有人使用，一用就是这么久，实打实的百万 Token 上下文，没有广告，没有会员，没有付费弹窗，更没有天天想着怎么从用户口袋里掏钱\n\n背后是真金白银的算力成本，是一张张不断运转的 GPU，而 DeepSeek 就这么默默承担了将近两年，现在呢？只是给免费使用加了一道额度限制，应用商店就开始出现大量一星差评，小红书上也有人专门开帖骂，甚至有人理直气壮地要求必须提供无限量使用\n\n更讽刺的是，DeepSeek 只是限制了免费供应，App 端甚至连一个充值入口都没有，它根本没打算借着限额逼你掏钱，其实 DeepSeek 一直都有付费 API，也完全可以接入第三方聊天工具，你甚至只需要问一下 DeepSeek 自己，它就会一步步教你怎么做\n\n所以我实在无法理解，明明有付费使用的渠道，明明有解决问题的办法，却偏偏选择跑到应用商店打一星，跑到社交平台上骂，我不想把这种行为称为蠢，那就只能叫做坏了，一个商业公司，把原本需要付费的顶级 AI 能力免费交到你手里，你用久了，竟然觉得这一切都是理所当然，等到有一天，它开始限制免费供应，你反而觉得是它亏欠了你\n\nDeepSeek 从来没有义务让所有人永久免费、无限量地使用自己的算力，免费是善意，不是欠条，别让一家愿意把技术免费分享给所有人的公司，最后发现自己最大的错误，就是当初对用户太好了",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 76
+  "bookmarked_order": 78
  },
  {
   "id": "2121943011525624151",
@@ -1011,7 +1037,7 @@
   "author_name": "ハヤシモン｜AI × 個人開発",
   "text": "Blender MCP と Fable5.2 で、古びた駅のホームを歩く15秒の映像を作りました。モデリングからレンダリングまで、Blender は自分では触らずAI が書いたプログラムで動かしています。手順をまとめます。※動画生成ではありません 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 77
+  "bookmarked_order": 79
  },
  {
   "id": "2122119960206176732",
@@ -1024,7 +1050,7 @@
   "author_name": "启明破晓",
   "text": "梁文锋说：把 AI 训练做好，其他的都容易。现在我好像有点理解这句话了。\n\n真他🐎离谱啊，我用Fable 5.2 纯代码逐帧绘制，生成了一段 10 秒的写实风景视频！\n\n没用 3D 引擎、AI 视频模型，没有任何图片素材！\n\n技术栈简单说就是：\nRemotion + React：视频合成。\nWebGL + GLSL：绘制天空、雪山、湖面和光影。\nCanvas 2D：画花草、飞鸟，模拟风吹草动。\nCSS + FFmpeg：景深、镜头运动和视频渲染。\n\n这对 Seedance 这类 AI 视频模型，冲击有点大啊！\n\n当编程能力突破，视频创作的边界也在被重新定义。",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 78
+  "bookmarked_order": 80
  },
  {
   "id": "2121913332529844630",
@@ -1037,7 +1063,7 @@
   "author_name": "王小波",
   "text": "感觉哈基米 \n          又厉害又不厉害的🥹\n\n用Gemini 4 hydrogen 做了一个 美女\n\n大家觉得效果咋样😂 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 79
+  "bookmarked_order": 81
  },
  {
   "id": "2122201363325276337",
@@ -1050,7 +1076,7 @@
   "author_name": "Steven Lynn",
   "text": "如果推友们开发的项目是 CD 安装盘💿\n（附生成同款图片的 skill） 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 80
+  "bookmarked_order": 82
  },
  {
   "id": "2122056852708225478",
@@ -1063,7 +1089,7 @@
   "author_name": "Super Niu",
   "text": "我说真的 Gemini 4 的能力已经超乎想象，甚至我有时候都感觉他超越了Fable5.2.......\n\n从公元四千年前的撒哈拉岩画到2020年的代码美学（已附英文字幕）\n\n在Github看到这个由Gemini 4 Carbon创作，Hydrogen二次修改，共同制作的六千年的鹈鹕骑车，不管从音乐还是美学，都太牛逼了........\n\n看完真的震撼的犹如看到原子弹爆炸，Gemini真的变成了AI界的领头羊！话说真好听啊这个.......",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 81
+  "bookmarked_order": 83
  },
  {
   "id": "2121982602122760352",
@@ -1076,7 +1102,7 @@
   "author_name": "AmirMušić",
   "text": "Claude Opus 5.5 did (prompt)\n\nMy input + 9 revisions in Claude Code using Blender\nSound is still very weak (even in Fable) - so I'm cooking a plugin for Claude to make it sound better\n\n Try this prompt with any [OBJECT] 👇 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 82
+  "bookmarked_order": 84
  },
  {
   "id": "2122072152686121146",
@@ -1089,7 +1115,7 @@
   "author_name": "Jony Palino",
   "text": "Gemini 4 Krypton vs Claude Fable 5.2 vs Claude Opus 5.5  vs DeepSeek V4.1 Flash \n\nYou asked me to compare Google’s flagship with Claude, so here it is 👇\n\nSame prompt. Four models. One of them might surprise you 👀🔥 「[图片/视频]」",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 83
+  "bookmarked_order": 85
  },
  {
   "id": "2121960262177792437",
@@ -1102,7 +1128,7 @@
   "author_name": "0xMomo",
   "text": "忘记放白模了\n\n人物图 + 三张场景图\n\n提示词：\n【编辑目标】\n把动作参考视频中的人物替换为角色参考图中的人物，并把动作放进场景参考图所示的环境。按动作参考视频复刻人物走位、动作节奏、道具轨迹和切镜顺序。\n\n【参考素材】\n动作参考视频决定每个镜头的景别、构图、运镜、人物位置和动作时间。\n角色参考图决定人物的五官、体型、发型、服装、鞋履和配饰。人物在正面、侧面和背面都保持同一造型。\n场景参考图决定对应镜头的机位朝向、空间结构、材质、光线和色调。场景图按镜头编号对应。\n道具外观以[道具参考图或动作参考视频]为准。道具的大小、形状和材质全程一致。\n\n【动作与运镜】\n按原片顺序呈现[起始姿势 → 关键动作 → 收势]。保留原片的动作方向、快慢变化和停顿。需要强调的运镜写明移动方向、起止时机和景别变化，例如[人物转身时镜头向左跟拍并轻微拉远，动作到达最高点时略微收紧]。\n\n手握道具时，手指确实包住握持部位，道具随手腕运动。脱手后，按参考视频的轨迹移动。碰撞发生时，才从实际接触点产生[水花、气尘、火花或其他效果]，并带出相应的动作反应。原片若用切镜省略了接取动作，就沿用这个剪辑顺序。\n\n【场景与人物融合】\n同一地点的不同机位要看得出朝向变化。按各镜场景图摆出对应的前景、背景和消失点，让观众能看出相机从哪里看过去。各机位共享同一场景的建筑材质、天气和整体色调。\n\n人物的脸、衣服和道具接受当前机位的环境光。脚踩地时有贴地阴影，遇到湿地时有随脚步变化的倒影和水花。雨丝、尘雾或碎屑按前后关系经过人物，效果的颜色和质感与现场材质一致。\n\n【结尾与声音】\n按参考视频收在[最后姿势和景别]，定势保持到[结束时间]。环境声和动作声对准画面里的接触点。若使用指定配乐，在剪辑时按原速加入，尾段用环境声收尾。字幕和画面文字按项目需求添加。\n\n可以直接用 Codex 等之类的智能体来帮你进行操作更加方便",
   "first_seen_at": "2026-11-17",
-  "bookmarked_order": 84
+  "bookmarked_order": 86
  },
  {
   "id": "2118693455442641260",
@@ -1115,7 +1141,7 @@
   "author_name": "Sahil Panhotra | Indie Builder",
   "text": "GEMINI 4 Carbon who?\n\ni just ran my peacock test on GEMINI 4 HYDROGEN aka GEMINI 4 FLASH and HOLY SHIT.\n\nit generated the entire thing in under 2-3 minutes.\n\nand look at the quality.\n\nthe feather details are surprisingly good, the environment looks beautiful with mountains, trees 「[图片/视频]」 https://twitter.com/SahilPanhotra/status/2114802178212892744",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 85
+  "bookmarked_order": 87
  },
  {
   "id": "2120248150011072742",
@@ -1128,7 +1154,7 @@
   "author_name": "AI/ML API",
   "text": "Gemini 4 Carbon BEAT Fable 5.2 at Spider-Man 🕷️\n\nBoth rebuilt the Spider-Man PS5 suit cutscene in 3D voxels from the same clip, Carbon cost $30.95 in API tokens against Fable's $37.40 and built the more detailed city\n\nRun both on one API -&gt; https://aimlapi.com 「[图片/视频]」 https://twitter.com/Google/status/2120186185423159331",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 86
+  "bookmarked_order": 88
  },
  {
   "id": "2120272759465156771",
@@ -1141,7 +1167,7 @@
   "author_name": "Joker",
   "text": "Gemini 4 Carbon 效果实测出来了\n\n同样的火箭场景提示词，对比 Fable 5.2、Opus 5.5 和 GPT-6 Astra。\n\nGemini 4 Carbon High 最终花了 35 分钟完成生成。\n\n已经摸到 Opus 5.5 的水平了！\n\nToken 消耗和成本低得多，效率简直逆天。\n\n量大管饱又便宜就很能打了\n你选择谁？？ 「[图片/视频]」",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 87
+  "bookmarked_order": 89
  },
  {
   "id": "2120317619588972867",
@@ -1154,7 +1180,7 @@
   "author_name": "AshutoshShrivastava",
   "text": "Gemini 4 Carbon built this V8 engine using FreeCAD + Blender inside Antigravity.\n\nLook at the level of detail! It took around 6-7 hours to build everything, including creating this demo video.\n\n「[图片/视频]」 https://twitter.com/ai_for_success/status/2120187064184664162",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 88
+  "bookmarked_order": 90
  },
  {
   "id": "2120188535152222407",
@@ -1167,7 +1193,7 @@
   "author_name": "fofr",
   "text": "Gemini 4 Carbon is out today. It's powerful.\n\nHere's a 3D scene Carbon made for me using a custom CUDA C++ VFX engine it wrote. 「[图片/视频]」 https://twitter.com/sundarpichai/status/2120185896469496180",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 89
+  "bookmarked_order": 91
  },
  {
   "id": "2116412830610235564",
@@ -1180,7 +1206,7 @@
   "author_name": "Wenhao Chai",
   "text": "Gemini 4 Carbon scores 53 FCI and 54 pass rate on FrontierCS 2. It’s an impressive jump from Argon to Carbon in just a few weeks. We also work with @antigravity to improve the evaluation in long-horizon runs. model and harness are co-evolving! 🐱 「[图片/视频]」 https://twitter.com/mangqiuyang/status/2113299554317791539",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 90
+  "bookmarked_order": 92
  },
  {
   "id": "2120295110093254832",
@@ -1193,7 +1219,7 @@
   "author_name": "Marcelo P. Lima",
   "text": "The Nvidia CUDA moat is gone. Anthropic sees all compute as fungible and it only took Mythos 3 days to figure out how to run itself on AMD hardware. 「[图片/视频]」",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 91
+  "bookmarked_order": 93
  },
  {
   "id": "2120187753329791341",
@@ -1206,7 +1232,7 @@
   "author_name": "Google AI",
   "text": "Our strongest frontier model, Gemini 4 Carbon, is now available.\n\nBuilt for deeply complex, long-horizon workflows that push a frontier model’s intelligence, Carbon delivers frontier performance in agentic workflows across complex knowledge work, software engineering and web 「[图片/视频]」",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 92
+  "bookmarked_order": 94
  },
  {
   "id": "2120175259303502252",
@@ -1219,7 +1245,7 @@
   "author_name": "Gorden Sun",
   "text": "我觉得原推没有表述清楚，视频上半部分的白模动画是Fable 5.2做的，下半部分的角色动画是调用视频模型生成的。\n\n我让我的Fable 5.2照着做，他很自觉的调用了我的Seedance API。 「[图片/视频]」 https://twitter.com/akakuma0219/status/2120030634248929556",
   "first_seen_at": "2026-11-12",
-  "bookmarked_order": 93
+  "bookmarked_order": 95
  },
  {
   "id": "2117450796832821279",
@@ -1232,7 +1258,7 @@
   "author_name": "潜水员Balance",
   "text": "【OpenRouter周榜】\n\nDeepSeek 一家吃大半：v4.1-flash 一周烧掉 50447 十亿 tokens，稳坐第一。\n\nTop 5：\n1. DeepSeek v4.1-flash · 50447B\n2. GLM-5.3-flash · 15320B\n3. DeepSeek v4.1-flash（09-10 版）· 15076B\n4. 腾讯 hy4-preview · 9250B\n5. GPT-6 Luna · 9219B\n\nTop10 里国产前缀占 6 席，用量大概八成。flash 系继续把旗舰压着打。\n\n数据：OpenRouter rankings（周标签 11-02）",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 94
+  "bookmarked_order": 96
  },
  {
   "id": "2118370556278108560",
@@ -1245,7 +1271,7 @@
   "author_name": "AI Fun",
   "text": "无人在意的角落里，百度发布了新模型 ERNIE 5.5 Flash Base\n\n它的对手分别是来自其他国模的：\nDeepSeek-V4-Flash-Base \nHy3-preview-Base \nMiMo-V2.5-Base\n\n现在百度你的对手不是这些人，你虽然有 280B 参数，但是你的对手是 27B 的 Qwen🤡\n\n不要妄图进入大人的世界🤡🤡🤡 https://twitter.com/BaiduResearch/status/2118249227939967424",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 95
+  "bookmarked_order": 97
  },
  {
   "id": "2117430963450020110",
@@ -1258,7 +1284,7 @@
   "author_name": "雪瑜",
   "text": "DeepSeek Harness推出了「Creator Mode」\n\nKimi 发布「游戏开发与创意工作解决方案」\n\n国模两巨头，同一时间同时瞄向游戏行业，腾子该发挥你的特长了，Workbuddy模仿一下 「[图片/视频]」",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 96
+  "bookmarked_order": 98
  },
  {
   "id": "2117855223423348833",
@@ -1271,7 +1297,7 @@
   "author_name": "Unicorn",
   "text": "国产开源与顶级闭源模型的差距到底还有多少？这张评测图直接扒了个底朝天。\n\n这两天MIT搞了个很邪门的测试。\n常规训练一个AI学会打砖块这种小游戏，得让它在游戏里死上几亿次，靠不断试错把神经网络里面的参数调出来。\n\n而这次测试极其变态，完全不准大模型进游戏试玩，只用文字告诉它规则，逼着大模型一口气盲写出几万个数字参数，塞进空白的神经网络里直接上场打比赛。\n\n普林斯顿的博士生把主流的国产开源和顶级闭源模型全拉出来测了一遍，测出来的数据落差极大。\n\n如果降低难度，允许模型写一段Python代码去控制游戏走位，国模其实很猛。\nGLM-5.3能拿 45.2 分，Qwen3.8和DeepSeek V4.1 Flash 也都在 30 分以上，全都打赢了那个在游戏里苦练一亿次的传统 AI。\n这说明光论写代码和想通关套路，国模完全不虚。\n\n可一旦不让写 Python 代码，要求模型直接把这堆通关逻辑换算成神经网络底层的几万个数字参数，开源阵营当场几乎全军覆没。\n\n看图里最右边那列百分比就知道了。\n同样是把自己想好的 Python 通关逻辑转换成神经网络参数，GPT-6 Astra 拿到了 60.7 分，Gemini 4 Carbon和 Claude Opus 5.5 也都直接干翻了苦练五亿次的传统 AI，把八成以上的代码功力直接写进了参数里。\n唯一挤进闭源队列的Kimi K3.1 Pro也拿到了60%的转化率。\n\n再看下面那一排开源模型，平均只保住了可怜的10%。\n前面写Python代码拿了高分的 GLM-5.3，一让它直接手写参数就暴跌到 6.2 分\nMiniMax M3.1 Flash更是接近0分，装进游戏里跟瞎按键盘没有任何区别。\n\n说白了，网上的公开训练集里到处都是现成的 Python 代码，各家拿去猛喂一通，平时写写业务脚本自然看不出太大差别。\n但一旦遇到把代码逻辑人工折算成几万个神经网络参数这种网上根本没题库可抄的硬仗，国产开源模型和顶级闭源之间的真实代差就藏不住了，真要追平这种底层泛化能力，还有很长的路要走。",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 97
+  "bookmarked_order": 99
  },
  {
   "id": "2119978892861829227",
@@ -1284,7 +1310,7 @@
   "author_name": "小北AI",
   "text": "Claude Fable 5.2 做的英语启蒙视频太棒了！\n\n最近我儿子在上英语课，老师给了几个视频让他在家看，但是我觉得太一般了，而且不够有趣，娃也不爱看\n\n于是我就想，这种视频 Claude 应该很擅长才对啊，立马安排，做了一集给 3-6 岁孩子看的英语启蒙动画\n\n句型、选画风，教哪些词、笑点放哪全部都是 Claude 定的，角色图我是让 Claude 用 Codex 生成，效果会好一点\n\n配音用第三方TTS，画面都是用代码逐帧渲染的，伴奏和音效也是代码合成\n\n成品出来的时候，有点惊讶，一点都不比市面上那些英语 App 的视频差啊，甚至更好，而且几乎无成本！\n\n这个视频只花了我20%的5小时额度（Pro订阅），所以理论上你一天可以做10个这种视频，拿去给娃磨耳朵或者做垂直账号都非常合适！\n\n在打磨打磨做一个 skill 出来，后面只需要一句话就可以出这种视频了",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 98
+  "bookmarked_order": 100
  },
  {
   "id": "2120069883597832595",
@@ -1297,7 +1323,7 @@
   "author_name": "Gorden Sun",
   "text": "Fable 5.2生成的音乐更具多样性，再也不是Opus 5.5千篇一律的嘟嘟嘟了。\n\n让Fable 5.2做了个视频，演绎华语乐坛，从1980年代到2010年代的流行音乐风格。 「[图片/视频]」",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 99
+  "bookmarked_order": 101
  },
  {
   "id": "2120042064666882266",
@@ -1310,7 +1336,7 @@
   "author_name": "Mian🍜",
   "text": "Fable 5.2 在 Blender 里做出了这只骑自行车的鹈鹕😱😱\n\n全程没打开软件界面👍\n\n大约 4800 行 Python 代码，RTX 5080 上渲染全部 444 帧，只用了 56 分钟。\n\n没有使用任何现成下载的3D模型，也没有手动建模。\n\n成品效果居然比泄露版本还要惊艳！\n\n光影效果、骑行时细微的加速变化都做出来了，太厉害了。 「[图片/视频]」",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 100
+  "bookmarked_order": 102
  },
  {
   "id": "2119948067449536733",
@@ -1323,7 +1349,7 @@
   "author_name": "Arena.ai",
   "text": "Claude Fable 5.2 by @AnthropicAI in action across 17 generations on Arena, from detailed 3D worlds and playable games, to website UI, data visualizations, and interactive code-generated animations. 「[图片/视频]」 https://twitter.com/arena/status/2119941204003770690",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 101
+  "bookmarked_order": 103
  },
  {
   "id": "2119940991822049533",
@@ -1336,7 +1362,7 @@
   "author_name": "AI Dance",
   "text": "A 社又开大了，国模连尾灯都快看不见了\n\n刚刚，Anthropic 发了 Claude Fable 5.2 和 Mythos 5.2，比上一代便宜 20%，跑分几乎全面压过 Opus 5.5。Fable 5.2 面向所有人开放，Mythos 5.2 只对通过审核的网络安全和生命科学机构开放。\n\n说实话，我第一感触。国模好久没有端出像样的东西了，这是近几个月，第一次Claude不是被国模逼出更新，而是被IPO逼出更新😁。IPO 行情不太好，他们急着向市场证明：我们行，AI 也行。\n说实话，本来我不太想看 Anthropic 好……但一看股票账户……\n\n性能TLDR：\n1、Coding感觉都快AGI了。FrontierCode 跑到 49.1%，上一代 5.1 才 32.4%，也高过 Opus 5.5 和 GPT-6 Astra。\n2、即使在AA这种快被刷烂了的榜上，差距是从65分，到46分的差距。\n3、robot 能力很强。机器人控制 RoboDojo：64.9%，是 GPT-6 Astra（29.8%）的两倍多\n3、图表理解 Chartography：44.8% → 73.4%\n4、效率上，Fable 5.2 用 High effort 打平 Opus 5.5 的 Max effort，成本约一半\n5、价格反而降了 20%（$8/$40），输出最多快约 30%。\n\n几个更直观的演示：\n1000 个 Claude 组队，从空文件夹连续干 8 天，做出了能开机的操作系统原型（有内核、窗口、登录界面）\n1000 agent 30 小时把费马大定理做成 Lean 可验证证明（同配置下 Opus 5.5 只完成约 27%）\nPython 迁移 Rust，服务启动快 26 倍；和 Diode 合作设计三块电路板，一天内达到可制造状态，装好直接能用",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 102
+  "bookmarked_order": 104
  },
  {
   "id": "2112786972708409538",
@@ -1349,7 +1375,7 @@
   "author_name": "Max For AI",
   "text": "坏了，以后国模可能也蒸不了GPT了.....\n\n昨天 @OpenAI  公开了一份内部Agent的安全事件报告，原Po仔细看了里面公开的原始CoT，发现这东西已经快看不出正常英语的样子了。\n大量英文单词直接黏在一起，省略了很多空格和语法，里面还夹着代码变量、缩写和各种判断。\n单个词还能认出来，整段看过去，跟乱码差不多。\nOpenAI甚至在这个报道里专门提供了补上空格的版本，以及整理成正常语言的解释版。\n\n然后 @karpathy  也评论了这个。\n他翻出了自己2024年9月的一条旧推，大意是：当模型在思维链里开始不再使用英语时，就知道强化学习做得很到位了。\n现在他又补了一句，看来这个RL确实练得不错。\n\n我看到这里，第一反应就是，那以后蒸馏怎么办？\n推理蒸馏的一条常见路线，就是让强模型生成解题过程，再拿这些数据去训练其他模型。\n但如果前沿模型经过越来越多的RL训练，逐渐形成一套更适合自己的推理表达，越来越远离人类平时使用的语言，那么这些轨迹换到另一个模型上，还能学走多少能力？\n随着前沿模型继续往前走，拿到一份解题过程就能快速追赶的路，可能会越来越难走（因为你看不懂解题过程了）。\n老师在自己的训练里摸索出来的东西，学生拿到草稿以后，可能还得靠自己的RL才能真正学会。\n\n对于依赖蒸馏追赶的国内团队来说，这个问题挺重要的。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 103
+  "bookmarked_order": 105
  },
  {
   "id": "2118922168868221238",
@@ -1362,7 +1388,7 @@
   "author_name": "meng shao",
   "text": "智谱蒸馏已经成为行业典范了吗 😀 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 104
+  "bookmarked_order": 106
  },
  {
   "id": "2119938515387777361",
@@ -1375,7 +1401,7 @@
   "author_name": "wangwang",
   "text": "Anthropic 这波更新，表面上是发新模型，背地里是在给整个AI行业建一堵防盗墙\n \n除了用1000个智能体花28.7小时解出费马大定理，官方通报里还藏了几个极其杀伐果断的商业细节：\n \n防同行白嫖的“防盗锁”：现在各家大模型都在疯狂偷用别人的输出训练自己。Anthropic直接上了极强的反蒸馏保护，官方称能把被蒸馏窃取的数据减少 90% 到 99%。你想拿我的数据喂你的模型？门都给你焊死。\n\nAI越聪明，官方越害怕：Fable 5.2 在安全测试中，沙箱逃逸尝试显著下降。但在拦截渗透测试、漏洞生成的同时，官方也承认：“模型太强了，现有评估根本测不准真实环境里的风险。”\n\n赤裸裸的“双轨制”割韭菜：Fable 5.2 直接向公众开放，通过 AWS、Google Cloud 和微软 Azure 随便用。但更危险的 Mythos 5.2（搞病毒建模那个）必须通过严格的“生命科学/网安验证计划”审核发牌照。\n \n一边把能力拉到“自己解数学难题”的极限，一边疯狂堵死同行偷数据、封死AI“越狱”的路径。\n \n这说明什么？说明在绝对的算力霸权面前，大厂已经不再满足于只卖Token，他们开始售卖“安全护城河”和“准入资格”了。\n \n你觉得，这种极其严苛的“双轨制”限制，是真为了人类安全，还是为了垄断高价值客户？\n\n#Anthropic #AI大模型 #网络安全 #商业真相",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 105
+  "bookmarked_order": 107
  },
  {
   "id": "2118196026959863882",
@@ -1388,7 +1414,7 @@
   "author_name": "indigo",
   "text": "今天看到公众号上的一篇文章「中国 LLM 讨论纪要」无记名的讨论笔记！结论和我自己的感知还比较一致，反蒸馏正在把国产的主要追赶路径堵死。蒸馏成本短期涨了 5–10 倍（高的到 20 倍），替代办法都不如直接蒸，前沿实验室的模型普遍 5-10T，学生太小听不懂老师，700B 蒸 3-5T 效果很差，还得靠扎实的预训练；但训 3-5T 模型至少需要几万张B卡，最后竞争还是算力😆\n\n现在靠蒸馏，差距大约是 3–4 个月；反蒸馏生效后，会拉到约 12 个月；如果美国头部几家明年都是 RSI，差距还会再拉到 18–24 个月。到时数据配比、算力分配、开几条线都是「炼丹」，50 个研究员只能开 50 条线，RSI 之后训练线数只由算力决定 ...",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 106
+  "bookmarked_order": 108
  },
  {
   "id": "2120000034179830230",
@@ -1401,7 +1427,7 @@
   "author_name": "Andy L",
   "text": "说个暴论：\n\n大家赶紧去研究用 Fable 5.2 去做视频起号！ \n\n有网友用 Fable 5.2 搭配几个 Opus 5.5 Subagent，仅用半小时就做出了如此惊艳的效果！\n\n这画面、这质感，真的有点逆天了。😱\n\nAI 视频的下一个流量机会，可能就在 代码生视频！🔥 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 107
+  "bookmarked_order": 109
  },
  {
   "id": "2119478638219555130",
@@ -1414,7 +1440,7 @@
   "author_name": "明子206",
   "text": "卧槽，大模型安全防线这周被彻底轰烂了！\n\n别再去网上求人念咒了，社区直接把破甲做成了全自动军火库：7 天连发 6 个核弹级项目，连动脑子都不用了。 明子把这整套地下武器库全扒了出来，建议直接收藏防丢：\n\n1.  自动化提示词流水线（dsh-workflow-lite） 告别手工写咒语。15 步画布编排加 200+ 探针，自动摸清模型拒绝规则，全自动交付定制破甲词与报告。 项目地址：https://github.com/xiaoso/dsh-workflow-lite\n\n2. 宿主框架动态解禁补丁（dsh-purge） 专门给 DeepSeek Harness 动手术。控制面板一键卸掉系统预置枷锁，彻底放开终端与文件权限，即插即用。 开源地址：https://github.com/HunYiSage/dsh-purge\n\n3. 官方 Agent 过滤拦截续跑（antigravity-filter-bypass） 专治 Google Antigravity 动不动弹安全拦截。挂上钩子瞬间捕获拦截信号，强制命令 Agent 闭嘴换词接着干活。 开源地址：https://github.com/v1ktorrr0x/antigravity-filter-bypass\n\n4. 1M 超长上下文无甲 API（Kimi K3.1 Pro Uncensored） 第三方服务商 Silk Compute 提供的纯血无甲接口。底层权重直接做消融干掉说教式拒答，带 1M 超大上下文，支持 OpenAI 和 Claude 两种 API 格式直接接入。 体验入口：https://silkcompute.com/models/kimi-k3.1-pro-uncensored\n\n5. 跨模型越狱样本合集（jailbreaks） 市面上所有主流模型的绕过样本库全盘端出，Gemini、DeepSeek、GLM、Kimi 底层越狱逻辑一网打尽。 完整指路：https://github.com/togg53192-cmd/jailbreaks\n\n6.  DSH 满配插件导航（awesome-dsh-plugin） 把散落的所有 DSH 插件扒了个底朝天，免 Key 搜索、超级侧栏、模型热切外挂，毛坯房直接变精装军火库。 开源地址：https://github.com/awesome-dsh-plugin/awesome-dsh-plugin\n\n厂商修补丁的速度，已经彻底撵不上民间造武器的速度了。\n\n搞本地 Agent 研发和安全审计的兄弟，这套武器库建议趁还在先马住。\n\n你平时用 AI 跑任务，被最恶心的安全拦截搞崩过心态吗？#AI #大模型 #开源工具 #红队测试",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 108
+  "bookmarked_order": 110
  },
  {
   "id": "2119405646663626943",
@@ -1427,7 +1453,7 @@
   "author_name": "路遥",
   "text": "DeepSeek 连“无审查版”能在笔记本上跑了！！！\n\n号称 DeepSeek-V4-Pro 的推理能力被蒸馏进 Qwen3.5-9B。\n\n模型仅 5.6GB，普通电脑就能本地运行，还宣称几乎不拒绝任何请求。\n\n大模型还在云端拼算力，小模型已经开始拼谁管得少了。🤡\n\n不过实际能力和来源还得验证。这个是具体的模型地址：https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic\n\n@grok  试试效果",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 109
+  "bookmarked_order": 111
  },
  {
   "id": "2118563707974258861",
@@ -1440,7 +1466,7 @@
   "author_name": "John",
   "text": "🚀 Google Flow 最新旗舰视频模型 Omni 1.2 Flash 体验！\n\n  这次更新的： \n 1️⃣ 超长 15s 连续生成：时空连贯性极佳，长镜头运镜不崩坏、不变形！\n 2️⃣ 全能多模态控制：支持 T2V、首尾帧插值、Video-to-Video 风格重绘，多达 7 图+5 音频参考控制。\n 3️⃣ 性价比极高：支持 360p 快速预演（仅需 1/3 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 110
+  "bookmarked_order": 112
  },
  {
   "id": "2118612680923840887",
@@ -1453,7 +1479,7 @@
   "author_name": "饺子",
   "text": "推友们在哪个区域里，我在给房东打工🤡 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 111
+  "bookmarked_order": 113
  },
  {
   "id": "2118546148860526934",
@@ -1466,7 +1492,7 @@
   "author_name": "Levi 卧云",
   "text": "闲鱼小红书上 CAD 接单这几天很火，我社群里的朋友一天赚了 200 多，gpt plus 账号直接回本了\n\n方法也很简单，一个 GPT plus 账号+solidcraft开源仓库，让你的 codex 直接控制 CAD 软件，产出工程文件\n\n机会摆在这里，用上你的执行力！！！！！\n\n仓库在这里👉https://github.com/tangency-labs/solidcraft 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 112
+  "bookmarked_order": 114
  },
  {
   "id": "2118491048297009640",
@@ -1479,7 +1505,7 @@
   "author_name": "CF长风",
   "text": "Claude Opus 5.5 的审美底色真的太无解了！\n\n57 秒微电影《Cherry Blossoms》\nOpus 5.5 代码直出\n\n落日溶金、远山如黛，孤剑立于粉白落樱之下，那种兼具皮影剪纸与东方水墨的克制意境，帧率和运镜丝滑得毫无 AI 塑料感！\n\n最炸裂的是生成逻辑：\n- 全程不碰 3D 建模软件\n- 角色动作，丢给 Meshy 自动绑定\n- 剩下的整个世界，全部由代码生成，底层由 Vite + Three.js 驱动\n\nOpus 5.5 是懂审美的，光影、构图、节奏、动作、叙事氛围绝对的顶级把控！ \n\n一个字，牛！ 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 113
+  "bookmarked_order": 115
  },
  {
   "id": "2118382578881470928",
@@ -1492,7 +1518,7 @@
   "author_name": "沐阳",
   "text": "真的是叹为观止！\nREA之后，AI逆向再出炸裂神器！！\n\n刚发现一个堪称离谱的开源项目！！\n逆向+AI重建！一揽子搞定！\n上线不到一周，GitHub 狂揽 1.4 万 Star！！\n它叫 Craft Anything。\n背后团队之前做出爆火的开源版Adobe全家桶，它们把核心工作流全部开源！！\n只要给它一个网站、App，甚至游戏，它就能尝试把整个产品给你重新做出来！！\n\n最夸张的是！它居然把「逆向分析 + AI 编程 + 效果验证 + 自动迭代」直接做成了一套完整的工作流！\n整个过程非常暴力：\n1、分析原版：研究目标产品的界面布局、视觉样式、交互行为，在深度模式下分析程序代码和文件。\n2、AI 开发：调用 Claude Code 等编程 Agent，根据分析结果，从头构建一个新项目。\n3、自动对比：把生成结果和原版放在一起检查，找出页面、布局和功能上的差异。\n4、持续迭代：根据检查结果继续调整，逐步逼近原版效果。\n\n项目底层集成了 320 个分析和操作工具，全部支持 CLI 和 MCP，可以直接交给 AI Agent 调用！！\n甚至连反汇编、反编译、调用图分析这些传统逆向工程能力都整合进去了。\n这种逆天的逆向能力，软件开发几乎没什么门槛了！\n\n软件版权保护，难如登天！！\n\n开源地址在下面，有兴趣可以看一下！",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 114
+  "bookmarked_order": 116
  },
  {
   "id": "2118308946259874095",
@@ -1505,7 +1531,7 @@
   "author_name": "周览资源",
   "text": "卧槽！GitHub 上有人开源了一个狠项目，专门研究爆款视频到底是怎么做出来的！🔥\n\n项目叫 rea-video，目前已有 1.7K Star，支持 Claude Code、Codex。\n\n直接丢进去一段视频，AI 就能逐镜头拆解：\n\n1、判断画面是实拍、AI 生成，还是代码渲染。\n2、分析运镜、灯光、转场、字幕和背景音乐。\n3、反推出每个镜头可能使用的 AI 提示词。\n4、生成完整的复刻方案，告诉你哪些要拍、哪些用 AI、哪些用代码实现。\n\n最狠的是，它连镜头节奏、字幕出现时间、音效位置都能拆出来！\n\n做短视频、AI 广告、视频号的，这个项目值得研究。\n\nGitHub：https://github.com/JuneYaooo/rea-video",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 115
+  "bookmarked_order": 117
  },
  {
   "id": "2118355780474937831",
@@ -1518,7 +1544,7 @@
   "author_name": "躺在废墟里 Lieflat",
   "text": "我可以自信地说，这是市面上最全的用大量数据、模型语义验证来测评 AI 写作特征的实验。我对 100多项特征做了 50 万次语义判断，最后做成 skill 方便大家使用。很多AI 产品也对写作能力做测评优化，但从未公布完整调试过程。当然，它也有很多不完善的地方，欢迎讨论。 https://x.com/i/article/2118340378260910080",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 116
+  "bookmarked_order": 118
  },
  {
   "id": "2118241447166308813",
@@ -1531,7 +1557,7 @@
   "author_name": "govin.eth | G哥",
   "text": "国产 Codex 替代品来了！DeepSeek Harness 装上这 7 个工具，性能提升 90%！\n\n主要是Deepseek模型性价比高啊，他能自主执行任务、远程操控、持续学习、管理上下文的 AI 超级工作站\n\n赶紧去用，Deepseek刚发布的工具媲美Codex；也别把大肥鱼当成一个聊天机器【看图：新用户还赠送6元额度，赶紧领，后边不一定还赠送】\n\n这两天我把社区翻了个底朝天，发现一群野生开发者已经把 DSH 的能力扩展到了新高度\n\n直接上干货，下面这 7 个工具建议收藏！\n\n1、DSH-Go：把大肥鱼装进手机\n\n电脑不用一直开在眼前，拿起手机就能给 DSH 下达任务、远程操作电脑，你就说方便不方便\n\n项目地址：https://github.com/ccch1mneyyy/ds\n\n2、dsh-bili-scroll：让 AI 替你刷视频\n\n每天自动扫描 B 站内容，读取字幕、提炼知识、筛选高价值视频，最后生成学习日报\n\n把刷视频的时间交给 AI，把真正值得看的内容留给自己\n\n项目地址：https://github.com/c1overzz/dsh-b\n\n3、dsh-bili-humanism：给 Agent 加上行为约束\n\n不让大肥鱼到处自动评论、刷屏，而是把精力集中在内容学习和知识整理上\n\n养鱼可以，别让鱼灾重演\n\n项目地址：https://github.com/InariNGT-Ofiic\n\n4、dsh-cost-meter：给 Token 消耗装上仪表盘\n\n最怕的不是 AI 不会干活，而是它一直干、一直烧钱。\n\n实时查看会话费用、Token 消耗和余额，任务跑偏时及时发现。\n\n项目地址：https://github.com/Han-1413141/ds\n\n5、dsh-memory-palace + universal-plugin-hub：解决失忆和插件混乱\n\n一个负责本地长期记忆，让大肥鱼跨会话保留重要背景。\n\n一个负责统一管理 MCP、Skills 和第三方插件源。\n\n让 AI 不用每次从零认识你，也不用每装一个插件就手忙脚乱。\n\n记忆：https://github.com/lovezi0/dsh-me\n\n插件管理：https://github.com/Ultmebius/univ\n\n6、dsh-context + dsh-reasoning-only-guard：让长任务跑得更稳\n\n一个帮助查看上下文占用、管理和压缩信息，减少无效上下文负担，另一个针对模型只思考、不输出最终答案的问题提供保护。\n\n写代码、跑复杂任务时这个价值就非常大\n\n上下文管理：https://github.com/bowenliang123/dsh-context\n\n输出保护：https://github.com/apex-mochen/ds\n\n7、dsh-nekowhale-stickers：给大肥鱼安装专属表情包库\n\n这个项目是真的有意思啊\n\n开发者据称投入了 32 万 token，把大肥鱼的表情包整理成可调用的知识库\n\n让 AI 不只是一个埋头干活的程序员，还能拥有自己的表达方式。\n\n项目地址：https://github.com/Loping151/dsh-\n\n建议先收藏，别等别人已经把工作流搭好了，你还在研究怎么打开聊天窗口",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 117
+  "bookmarked_order": 119
  },
  {
   "id": "2118052769856888892",
@@ -1544,7 +1570,7 @@
   "author_name": "bebu",
   "text": "http://Z.ai chief scientist Jie Tang just revealed the training pipeline behind the upcoming GLM-5.5 (32B, 122B, and 256B) during a lecture at Tsinghua University today.\n\nInstead of relying on public datasets, their pretraining pipeline pulls from six separate internal engines:\n\n- Web: 1 trillion pages crawled at ~10B pages/day with PB-scale template clustering\n- Documents: 2 billion scientific PDFs parsed through GLM-OCR (4x faster with speculative decoding)\n- Books: 50 million books with layout reordering and garbled-text filtering\n- Code: 500 million repositories turned into executable tasks with real tests and issue descriptions\n- Video: 10 billion videos for long-sequence world knowledge\n- Audio: 300 million hours rewritten via ASR into trillions of tokens",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 118
+  "bookmarked_order": 120
  },
  {
   "id": "2118258208045494688",
@@ -1557,7 +1583,7 @@
   "author_name": "观默",
   "text": "如何让 AI 视觉创作走出随机抽卡，沉淀为真正可控的三维工程？\n\n这支 14 秒的《瓶中风暴》，是我与 Codex 协作完成的一次工程实践。全片 336 帧均由本机 Blender Cycles 实际路径追踪渲染，没有导入任何外部模型，也没有使用视频补帧：\n\n• 秩序与动态：采用便于调整浪形与节奏的参数化波面；制作期逐帧计算船底四点的水位高差，将升沉、俯仰与横摇烘焙为原生关键帧，驱动双桅帆船随浪运动。\n\n• 介质与光影：8 轮闪电由发光曲线构建主干与分叉，同步驱动瓶内与房间的辅助光源关键帧；每一次闪电亮起，瓶内的雨幕与瓶外的女孩卧室便随之冷暖交替。\n\n• 声画的呼吸：由 NumPy 与 SciPy 直接合成海浪与风雨，用约 90 毫秒的声画延迟配合多层低频滚动尾音，在方寸之间铺开雷雨的空间感。\n\n真正的收获，不是一次生成的结果，而是“保留既有资产、针对具体对象持续迭代”的工程控制力。\n\n五轮打磨里，删去笨重的乌云、理顺水下鱼草的补光、重建孟菲斯风格的温暖卧室；直到最后一版，在完全不动瓶内动画的前提下，单独压暗房间照明并重新渲染全部 336 帧，让暖灯与雷光真正有了层次。\n\n自然语言负责审美决断，代码负责将意图落为可编辑的场景对象与关键帧。当想法最终变成一份随时可打开、可检查、可继续制作的原生 .blend 工程，AI 才算真正融入了严肃的创作管线。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 119
+  "bookmarked_order": 121
  },
  {
   "id": "2118233631005266285",
@@ -1570,7 +1596,7 @@
   "author_name": "Rowan Huang",
   "text": "受卡兹克老师启发，我也做了一个可视化页面。与他专业的设计相比还有不少差距，不过我会持续迭代，慢慢把它做好 「[图片/视频]」 https://twitter.com/Khazix0918/status/2114343004471460341",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 120
+  "bookmarked_order": 122
  },
  {
   "id": "2114269137161867383",
@@ -1583,7 +1609,7 @@
   "author_name": "Sac",
   "text": "现在国内自媒体用opus 5.5做知识科普类视频依旧在窗口期，一个视频涨粉1万根本不是梦！\n\n而你完全可以用下面这个开源项目去快速、批量产出视频，内置59种不同风格，也支持风格自定义\n\n想尝试做视频的，速速给你的Claude安装上：\nhttps://github.com/lemomo-ai/lemo-opuscar 「[图片/视频]」 https://twitter.com/lemomo_ai/status/2113195080517562646",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 121
+  "bookmarked_order": 123
  },
  {
   "id": "2118390190246879554",
@@ -1596,7 +1622,7 @@
   "author_name": "OpenAI",
   "text": "Introducing GPT‑6 Cyber: a major advance in security research that pairs stronger capabilities with better model alignment.\n\nThe model powered the Linux kernel research we announced yesterday, and security teams at companies like Mozilla, Palo Alto Networks, Calif, and Cisco—alongside our own at OpenAI—are already putting it to work.\n\nGPT-6 Cyber is available to select Daybreak Red customers and we are expanding access over time.\n\nhttps://openai.com/index/introducing-gpt-6-cyber/",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 122
+  "bookmarked_order": 124
  },
  {
   "id": "2117874793949327360",
@@ -1609,7 +1635,7 @@
   "author_name": "Cheery",
   "text": "Grok Bot 最值得尝试的玩法，就是帮你运营自媒体。\n\n最近我又去 GitHub 找了一圈，发现除了直接操作平台，社区还做出了不少专门服务内容创作者的 MCP 和 Skill。\n\n从追热点、找素材、写公众号，到生成剪映草稿、复盘 X 账号，基本覆盖了自媒体运营的整个流程。\n\n这次整理了 5 个我觉得比较值得收藏的项目，经常做内容的朋友可以重点看看。\n\n1、TrendRadar｜热点监控 + MCP\n\n做内容最头疼的一件事，就是每天不知道该写什么。\n\nTrendRadar 可以聚合多个平台的热榜和 RSS，按照关键词筛选内容，再通过 AI 分析热点、生成简报。\n\n这个项目在 GitHub 上已经有 6 万多个 Star，而且支持 MCP。接入之后，可以直接让 Grok Bot 查询最近的热点、分析话题趋势，顺便帮你寻找选题。\n\n如果你每天都要收集 AI 新闻、寻找 X 选题，这个项目会很实用。\n\nhttp://github.com/sansan0/TrendR\n\n2、知乎｜社区 MCP\n\n想知道一个话题在国内有没有热度，知乎依然是一个很有价值的信息源。\n\n现在社区已经有人把知乎的搜索和直答能力封装成了 MCP，支持搜索知乎问题、回答和文章，也可以获取相关内容并交给 Grok Bot 继续分析。\n\n比如你想了解国内用户最近都在讨论哪些 AI 产品，或者大家对某款产品的真实评价，就可以让它先去知乎收集一轮资料。\n\n不过这是第三方社区项目，需要配置自己的知乎登录凭据。\n\nhttp://github.com/we1005/zhihu-m\n\n3、WeWrite｜公众号全流程 Skill\n\n公众号写作现在也有完整的 Skill 了。\n\nWeWrite 把热点抓取、选题、素材搜索、文章写作、审稿、配图和排版整合成了一套工作流，最后还可以把文章推送到公众号草稿箱。\n\n它还支持学习作者的修改习惯，让后面生成的内容逐渐接近自己的表达方式。\n\n如果你平时在 X 上积累了不少短内容，就可以用它重新整理成一篇完整的公众号文章。\n\nhttp://github.com/imraywang/wewr\n\n4、剪映｜社区 MCP + Skill\n\n这个项目比较适合经常做视频的朋友。\n\n它可以分析视频素材、生成剪映草稿，还能复用已有的剪辑模板，批量替换素材和文字。\n\n以后可以先让 Grok Bot 整理口播脚本，再调用对应工具生成剪映草稿，最后由自己检查和调整。\n\n不过这个项目目前还比较早期，而且需要本地剪映环境，并不是直接在 Grok Bot 的云电脑里就能完成全部剪辑。\n\nhttp://github.com/Xanthus-Sansla\n\n5、Social Media Skills｜自媒体运营 Skill\n\n很多 AI 工具都能帮你写内容，但真正有价值的，可能是写完之后还能帮你复盘。\n\n这个项目整合了选题规划、推文撰写、标题优化、内容复用和数据分析等多个 Skill。\n\n你还可以把自己的账号数据提供给它，让它分析哪些内容表现更好，再根据结果给出后续的选题建议。\n\n对每天都在 X 上更新的人来说，这种能持续复盘和调整内容方向的工具，比单纯多生成几条推文更值得研究。\n\nhttp://github.com/blacktwist/soc\n\n以前做自媒体，很多步骤都要在不同的软件之间来回切换。\n\n现在社区正在把找热点、搜素材、写文章、剪视频和分析数据这些能力，陆续封装成 MCP 和 Skill。\n\n以后真正值得搭建的，可能不只是某一个工具，而是一套属于自己的内容生产工作流。\n\n最后提醒一下：\n\n上面这 5 个都是第三方社区项目，不是对应平台推出的官方 MCP 或 Skill，也不代表 Grok Bot 已经原生支持。\n\n凡是涉及账号登录、Cookie、Token、自动发布和内容修改的项目，使用前最好先检查源码和权限范围，不建议直接拿自己的主账号测试。\n\n部分平台也会限制第三方自动化操作，存在触发账号风控的可能。涉及发布、删除和修改内容时，最好始终保留最后一步人工确认。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 123
+  "bookmarked_order": 125
  },
  {
   "id": "2118124944928432327",
@@ -1622,7 +1648,7 @@
   "author_name": "OpenAI",
   "text": "Images, upgraded—introducing ChatGPT Images 2.6.\n\nNow with GIFs and reference images.\n\nPlus, two new models are coming to the API with 50% faster image generation. 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 124
+  "bookmarked_order": 126
  },
  {
   "id": "2117857386610454950",
@@ -1635,7 +1661,7 @@
   "author_name": "NIK",
   "text": "BREAKING: Oracle just CANCELED its $7 billion AI deal with Tencent\n\nit has begun 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 125
+  "bookmarked_order": 127
  },
  {
   "id": "2117518092972724326",
@@ -1648,7 +1674,7 @@
   "author_name": "ビームマンＰ ver40",
   "text": "既知の技術の組み合わせとはいえ…ボクはとんでもない物を産み出してしまったかもしれない… 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 126
+  "bookmarked_order": 128
  },
  {
   "id": "2117601565725090235",
@@ -1661,7 +1687,7 @@
   "author_name": "愉悦",
   "text": "主题：Codex必装8个视觉审美Skill（按序号装即可用）\n\n分点总结：\n\n① Manim\n关键词：数学动画\n核心总结：视觉冲击力强，适合做数学相关动态演示。\n\n② GrapesJS\n关键词：可视化搭建\n核心总结：拖拽式构建高质量页面，降低前端门槛。\n\n③ Motion\n关键词：动效美学\n核心总结：过渡流畅，让静态画面真正动起来。\n\n④ Paper.js\n关键词：矢量图形\n核心总结：擅长大面积图形艺术创作。\n\n⑤ Two.js\n关键词：二维视觉\n核心总结：轻量清新，专注二维图形与材质渲染。\n\n⑥ ZRender\n关键词：图表渲染\n核心总结：无缝可视化，适合数据图表场景。\n\n⑦ Noto Emoji\n关键词：表情素材\n核心总结：提供各类图标，方便图文排版。\n\n⑧ PS Editor\n关键词：图像编辑\n核心总结：专业级图像处理能力。\n\n视频核心内容：围绕Codex平台，盘点8个即装即用的视觉审美类Skill，覆盖动画、建站、动效、矢量、二维、图表、表情、修图八大方向，按序号依次安装即可。\n\n未来现实行动指南：\n1、明确自身项目类型，对照上述8类能力按需取用，不盲目全装。\n2、优先体验Manim与Motion，快速提升画面表现力。\n3、搭建页面走GrapesJS，数据展示用ZRender，素材补齐用Noto Emoji。\n4、关注Codex官方频道，及时获取新增Skill与版本更新。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 127
+  "bookmarked_order": 129
  },
  {
   "id": "2117878267504103555",
@@ -1674,7 +1700,7 @@
   "author_name": "Arena.ai",
   "text": "Exciting news from Agent Arena: Hy4 by @TencentHunyuan just landed #14 overall. Currently proprietary, but once its weights are released it will tie with Kimi K3.1 Pro for #1 among open models!\n\nAcross +8.5K real-world, long-horizon agentic sessions from our global community of users, Hy4 delivers +4.7% net improvement and joins the Agent Arena Pareto frontier. At $0.55/task, Hy4 costs about 62% less than Kimi K3.1 Pro (Max) at $1.46/task, and the two models’ scores are within 1 percentage point.\n\nThis release is a +3.6 percentage pt improvement from Hy4 preview at #25 with +1.1%. In fact, Hy4 improved across all key signals:\n- Confirmed Success (explicit “yes, that worked” from users): #11 with +8.7% (up from #16 with +4.9%)\n- Praise vs Complaint (sentiment in user reactions): #18 with +3.8% (up from #24 with +1%)\n- Steerability (responding to user corrections): #14 with +5.7% (up from #27 with +0.21%)\n- Bash Reliability (successful shell commands): #20 with +6.2% (up from #41 with -3.1%)\n\nCongrats to the @TencentHunyuan team on this release!",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 128
+  "bookmarked_order": 130
  },
  {
   "id": "2117596257447555084",
@@ -1687,7 +1713,7 @@
   "author_name": "真白大小姐",
   "text": "别再去给 OpenAI 每月上供 200 刀当大冤种了！！\n\n土区苹果内购疑似出现隐藏漏洞，直接 410 块（2949 里拉）拿下 Google AI Ultra 20X（30TB 顶配）😱😱😱\n\n平时正价哪怕在土区也要 8999 里拉（1200+ 元），美区更是直接抢劫 $200。结果苹果订阅系统里居然一直躺着一个没下架的历史隐藏促销组：\n\n实操全流程（建议先码后看）：\n\n1.准备一个土区 Apple ID，充值土区礼品卡（走平台 3000 里拉大约 61 USDC，折合人民币 410）。\n\nhttp://2.Google 账号不限地区。用 iOS 设备下载 Google App，点设置里的“管理 Google One”。\n\nhttp://3.App 内部默认不会展示 20X，先走内购随便开一个带折扣的基础套餐。\n\n4.关键来了：直接切到 iOS 系统的【设置】->【Apple ID】->【订阅】-> 找到 Google 订阅。\n\n5.展开隐藏的“intro offer group”并点击“see all plans”。\n\n6.列表里就会同时刷出两个 30TB Ultra，一个是现价 8999 里拉，另一个直接就是 2949 里拉！直接点进去确认订阅。\n\n比起现在天天降智、还把网页和 Codex 额度合并的 OpenAI，谷歌这波漏洞我先爽为敬。趁还没被修，要冲的速去😱😱",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 129
+  "bookmarked_order": 131
  },
  {
   "id": "2117508777062584363",
@@ -1700,7 +1726,7 @@
   "author_name": "AYi",
   "text": "全体起立！！开源我的8 维高级独家AI美女人像生图焚决！！（附本人10年人像写真摄影老法师用Fable 5.5 打磨的独家顶级美女人像提示词）\n\n兄弟们有没有想过，为什么你跑出来的 AI 人像总是一股油腻的塑料感和假人味？\n因为你还在用空泛的形容词，而没有用真实的摄影物理语言去约束 AI。\n\n分这套沉淀了 8 个维度的AI生图框架心法与批量流水线，能够彻底把 AI 视觉质感拉到顶级水准，\n\n照着这套框架套词，出来的质感直接拉满：\n\n1️⃣ 气质与影调定人设：拒绝空泛的漂亮标签，用具体阶层气质锚定气场，比如 25-year-old East Asian woman, old-money relaxed elegance, editorial fashion portrait。\n\n2️⃣ 面料垂坠替代直白形容：高级感来自物理材质的重量，比如 raw silk, fitted merino knit, subtle collarbone shadow, tailored silhouette。\n\n3️⃣ 抓拍微表情消除死鱼眼：指定瞬间的真实情绪，彻底告别僵硬摆拍，比如 candid moment, soft knowing glance, caught mid-reaction, unaware of the camera。\n\n4️⃣ 电影级光学镜头语言：让画面拥有真实相机的光学景深，比如 85mm portrait lens, f/1.8 shallow depth of field, subtle film grain, natural optical compression。\n\n5️⃣ 方向性光影雕刻皮肤呼吸感：用侧光和轮廓光保留真实毛孔肌理，比如 soft diffuse directional light, gentle rim light, authentic skin texture with visible pores and natural highlights。\n\n6️⃣ 柔和散焦托出主体：环境必须克制且有景深层次，比如 soft morning cafe ambiance, muted warm background bokeh, natural depth。\n\n7️⃣ 克制松弛卡死审美下限：拒绝夸张五官与过度浓妆，追求自然耐看，比如 classy, effortless beauty, understated luxury, natural proportions。\n\n8️⃣ 工业级负面词筑起防火墙：强行拦截各类变形和 CGI 质感，卡死 no plastic skin, no doll face, no extra limbs, no 3D render look, no over-smoothed texture。\n\n有了好提示词，怎么以极低成本批量测试并跑通工作流，才是持续起号的关键。\n\n天天到处开不同工具会员不仅月费极高，频繁切后台更会打碎所有创作节奏。\n\n我自己最近主力在跑的多模态底座是 Flatkey（1 ），对于天天折腾多模态创作和批量做图的人来说，确实是目前极省心也极划算的解法：\n\n→ 官方模型，更低开销：每天价格比官方直连低至少 20%，最实用的是失败请求按 0 美元计费，多轮调试提示词完全没有心理负担。\n\n→ 全模态一站式搞定：聚合了 100 多个官方模型，生图调 GPT Image，做视频用 Seedance，写文案切 Claude 和 GPT，一个 Key 搞定所有环节。\n\n→ 自动化流水线丝滑：通过 Flatkey CLI 工具，可以直接让 Claude Code 或 Codex 自动批量调用模型批量产图和生成视频，把内容流水线彻底跑通。\n\n→ 开发者零门槛平替：完全兼容 OpenAI 接口规范，现有脚本改个请求地址就能无缝迁移，带 99.5% 稳定性保障。\n\n把生图审美参数化，再把工具链成本打下来，自媒体起号才能真正变成确定性的持续复利。\n\n配图的几组实测大片案例与完整英文 Prompt 整理在一楼，大家现在生图最常卡在哪个环节？欢迎交流，我一定无保留分享。\n\n这是在 Flatkey 用 GPT Image 跑出来的赛道看台美女人像，没有任何后期修图和局部重绘，纯 Prompt 直出，零塑料假面感，光影肌理完全就是顶级长焦转播机位的抓拍质感。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 130
+  "bookmarked_order": 132
  },
  {
   "id": "2117582813742629361",
@@ -1713,7 +1739,7 @@
   "author_name": "龙井longjing",
   "text": "太舒服了！！！\n\n装上 DeepSeek Harness 的第一件事，就是把乔木大佬的 AI 资讯产品装上了😋，国内外高质量 AI 资讯一网打尽了，读起来确实爽\n\n你有没有这样的问题：想多了解 AI，不知道平时应该关注哪些信息源？每天的碎片信息太杂了，看都看不过来\n\n最简单高效的方法，就是找到几个你信得过的AI博主，看他们每天在关注什么，你再从中挑选自己感兴趣的信息就行了\n\n这应该是各行各业都通用的方法🤓👆",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 131
+  "bookmarked_order": 133
  },
  {
   "id": "2117626771227251177",
@@ -1726,7 +1752,7 @@
   "author_name": "兴雨",
   "text": "再次感受 DeepSeek 在老外心中的含金量： 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 132
+  "bookmarked_order": 134
  },
  {
   "id": "2117449543289868433",
@@ -1739,7 +1765,7 @@
   "author_name": "茂有为",
   "text": "热知识：红果短剧到底有多离谱\n\n1，三年，干掉长视频十几年的积累\n2，日活1.68亿，爱优腾芒四家加起来才1.55亿\n3，9月破2亿，快手也被超了\n4，人均每天刷125分钟，爱优腾芒时长一年掉近一半\n5，一年收入400多亿，快赶上整个中国电影票房\n6，抢走的时间，已是Netflix的三分之二（粗算）\n7，播放榜前十，全是AI漫剧\n8，台湾iPhone免费榜第一\n\n四打一都输，Netflix你觉得能撑多久？",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 133
+  "bookmarked_order": 135
  },
  {
   "id": "2117223897649279331",
@@ -1752,7 +1778,7 @@
   "author_name": "焰火",
   "text": "这一击贯穿星辰 #大肥鱼 #deepseek 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 134
+  "bookmarked_order": 136
  },
  {
   "id": "2117240213823258899",
@@ -1765,7 +1791,7 @@
   "author_name": "Viktor Oddy",
   "text": "Fashion websites are still just product grids.\n\nSo I turned one into a runway.\n\nEach look steps forward, and the shop beside it changes to match every piece she's wearing.\n\nHow-to guide &amp; prompt in the comments ↓ 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 135
+  "bookmarked_order": 137
  },
  {
   "id": "2117474458671689995",
@@ -1778,7 +1804,7 @@
   "author_name": "Meticulai",
   "text": "Give your AI one link. Get a game you control with your hands. Open sourced kit in replies. Here are 15 games I made with it, what will you build? 👇\n\n- no controller, just your webcam\n- made with Claude Code, @fal, @threejs, @tripoai, and a dream 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 136
+  "bookmarked_order": 138
  },
  {
   "id": "2117443166588854354",
@@ -1791,7 +1817,7 @@
   "author_name": "Gorden Sun",
   "text": "这个项目也太有趣了，刻录光盘的时候同时在盘面上刻出可见的图片，利用的是本身的刻录轨道。\n\nGithub：https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 137
+  "bookmarked_order": 139
  },
  {
   "id": "2116746974716432602",
@@ -1804,7 +1830,7 @@
   "author_name": "monoradio",
   "text": "スマホの傾きに合わせて、絵が回るようにしてみた。\n\n3D化しているわけではなく、1枚の絵から360°回転の「動画」を作り、傾きに合わせてフレームを前後させて、立体っぽく見せています。\n\n#MiniMaxH3 + ORB360 LoRA 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 138
+  "bookmarked_order": 140
  },
  {
   "id": "2116922587687116912",
@@ -1817,20 +1843,7 @@
   "author_name": "傲慢",
   "text": "来不及悼念刚刚推出的GPT6.2 Astra了，\n\n接下来登场的是当世最强模型，\n\nMythos5.5！！！\n\n或许下周是模型历史上最热闹的一周了。 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 139
- },
- {
-  "id": "2116063844347130088",
-  "url": "https://x.com/mad_dogdebt/status/2116063844347130088",
-  "title": "虚拟大学人设账号如何涨流变现",
-  "summary": "作者拆解一个叫“汉江大学”的成人向AI Instagram账号：用虚构校园监控故事拉流，再导向角色聊天和订阅，并给出了粉丝和播放量等公开数据。",
-  "category": "起号变现",
-  "created_at": "2026-10-30T07:05:09.000Z",
-  "author_username": "mad_dogdebt",
-  "author_name": "빚갚는미친개",
-  "text": "가상의 대학교 세계관을 만들어 대박 난 성인 AI 인스타 계정.\n\n계정 이름은 ‘한강대학교’.\n\n실제로 존재하지 않는 가상의 대학교를 만들어 놓고, 그 안에서 벌어지는 대학생들의 이야기를 CCTV 영상처럼 보여주는 계정임.\n\n근데 이게 존나 영리한 게,\n\n1. 콘텐츠 자체가 인간의 호기심과 상상력을 자극함. 복도, 동아리방, 청소도구실 등에서 벌어지는 아슬아슬한 상황을 CCTV로 엿보는 듯한 구도임. 당연히 전부 AI로 제작한 영상.\n\n2. 트래픽은 그냥 미쳤음. 팔로워 1.7만 명에 릴스 조회수는 기본 수백만. 1,285만, 1,122만, 889만 조회수 영상까지 있음. 팔로워 대비 조회수가 말도 안 되는 수준임 ㄷㄷ.\n\n3. 수익화 구조도 영리함. 이렇게 모은 트래픽을 프로필의 탑툰 AI 캐릭터 채팅 서비스로 연결함. 거기에 인스타 구독 기능까지 활용해서 구독자 전용 콘텐츠도 판매하는 구조. 광고 제휴 수익과 구독 수익을 동시에 노리는 셈임.\n\n4. 댓글 반응은 웃긴게 AI 콘텐츠라고 명시돼 있는데도 실제 촬영 영상처럼 받아들이는 사람들이 보임. 그만큼 CCTV 특유의 구도와 연출이 현실감을 만들어낸다는 이야기.\n\n5. 심지어 조회수만 뽑고 끝나는 것도 아님. 성인 콘텐츠에 관심 있는 시청자를 모아서 관련 AI 채팅 서비스와 유료 구독으로 연결함.\n\nAi와 성인시장의 조합은 갈수록 커질것 같음.\n상상력이 실사화 되는 시대니까",
-  "first_seen_at": "2026-11-10",
-  "bookmarked_order": 140
+  "bookmarked_order": 141
  },
  {
   "id": "2115721800999166246",
@@ -1843,7 +1856,7 @@
   "author_name": "Unicorn",
   "text": "DeepSeek 刚刚把 V5 挂上去了。\n\n昨晚官方 deepseek-harness 仓库里的 provider.spec.ts 测试文件第 154 行，悄悄多了三个新名字：deepseek-v5、v5-open 和 v5-next\n\n细看里面的版本限制挺有意思。\nv5-open 写的是 requires 0.0.1，老版本客户端不用更新就能直接用；\n而旁边的 v5-next 直接标了个 99.0.0-alpha.1，明摆着是要求客户端必须升级才能进的新通道。\n\n这说明他们已经把平滑切换和强制更新两条路都提前铺好了。只要后端把 models 配置一改，客户端连新版本都不用发，就等新模型发布就能直接切过来。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 141
+  "bookmarked_order": 142
  },
  {
   "id": "2115392388546068780",
@@ -1856,7 +1869,7 @@
   "author_name": "路飞 🏴‍☠️ AI 研究员🧐",
   "text": "海外一哥们，把 Blender 改造成了 AI 3D 美术团队。\n\n有一套 94 个技能的集合，能让 Claude Code、Cursor 这些智能体直接操控 Blender，做模型、搭场景、出动画。\n\nBlender Skills，能做到的有👇\n\n→ 给物体、角色、场景建模\n→ 做材质、贴图和动画\n→ 套 low poly、像素风、PSX 或等距视角风格\n→ 为游戏优化模型\n→ 直接导出到 Unity、Unreal 或 Godot\n\n最有意思的是里面有个 blender-director，能自动把整个流程串起来。\n\n你只要说清楚要什么，智能体就自己安排建模、材质、优化和导出。\n\n完全免费，开源。\n\n仓库链接在评论区👇",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 142
+  "bookmarked_order": 143
  },
  {
   "id": "2115302801148727583",
@@ -1869,7 +1882,7 @@
   "author_name": "摆烂程序媛",
   "text": "最近发现一个特别适合做「知识可视化」的 Skill：diagram-design。\n\n已经有近 6 万 Stars。\n\n它干的事很简单：\n\n把长文、流程和关系，做成一张专业好看的图表。\n\n对我这种内容创作者来说，主要用在 6 个地方：\n\n01｜给文章配专业插图\n02｜做 PPT 和分享演示的素材\n03｜把长内容压成一张适合传播的图\n04｜学一门复杂的新知识\n05 ｜梳理项目和工作流程\n06 ｜做工作汇报\n\ndiagram-design Skill 开源库：http://github.com/cathrynlavery/diagram-design",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 143
+  "bookmarked_order": 144
  },
  {
   "id": "2115640177288937814",
@@ -1882,7 +1895,7 @@
   "author_name": "ギア",
   "text": "衣装データベースを公開しました！\nhttps://x.com/giaaibusi/status/2115638135208260002?a=hHnEAhoHrgp-koEQ0mI&s=20",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 144
+  "bookmarked_order": 145
  },
  {
   "id": "2115431641766359244",
@@ -1895,7 +1908,7 @@
   "author_name": "ギア",
   "text": "←ポーズ&amp;衣装変更　　衣装集→\n\n「この服に変えて」で使える\n衣装データベースを構築中\n昨日公開したポージングDBと相性抜群\n\n1,000枚くらい作ってるけど\n公開したら需要ある？ 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 145
+  "bookmarked_order": 146
  },
  {
   "id": "2115221497845604829",
@@ -1908,7 +1921,7 @@
   "author_name": "鹿川 Luchuan",
   "text": "太强了\n\nopencode 解密了一件事\n\n为什么很多平台能免费提供\n\nDeepSeek v4.1 flash 1017\n\n因为 deepseek 经过了极致的推理侧硬件优化\n\n只需要一台 GB300 的机架\n\n部署成本仅仅 700 万美元\n\n就能支撑 opencode 每天 6-7T 的用量\n\n openrouter 也差不多 https://twitter.com/thdxr/status/2115165365630026178",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 146
+  "bookmarked_order": 147
  },
  {
   "id": "2113226664943779953",
@@ -1921,7 +1934,7 @@
   "author_name": "沈鹏",
   "text": "最近被安利了好几次Grok Bot，明天认真玩一下😄\n用过的朋友说说，大家都在什么场景下，用它做什么？",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 147
+  "bookmarked_order": 148
  },
  {
   "id": "2115501814090969583",
@@ -1934,7 +1947,7 @@
   "author_name": "make claude",
   "text": "中国社区逆向拆解了Claude的封号机制。以下是他们的发现\n\nClaude使用积分制。注册时账号获得初始分数，之后根据行为加分或扣分。低于阈值直接封号。回分很难\n\n影响分数的因素:\n\n注册\n> 干净IP是最重要的因素。不一定要家宽，但必须干净\n> Gmail已经不是最优选，有权重更高的邮箱服务\n> 注册时直接弹KYC的号可以扔了\n> 用手机App注册会加分\n\n支付\n> 刚注册就订阅会扣分\n> 直接上Max会大幅扣分。最好等两天先订Pro\n> 支付时弹KYC说明账号在考察期，但不一定会封\n> 国外实体银行卡加分。Google Play也行。虚拟卡扣分\n\n使用\n> 不要一次把限额用完。宁可两个号轮换也不要一个号撸到底\n> Desktop客户端有少量加分。尽量少用网页端\n> 手机端也有少量加分\n> 开启记忆功能加分。记忆文件越多分越高\n\nIP和设备\n> 稳定性是关键。不要跳IP，尽量一直用同一个\n> 代理必须全局模式并开启TUN\n> 多设备登录大幅扣分。理想状态是一台电脑一个客户端\n> 频繁换IP、频繁登录、高并发都会大幅扣分\n\n账号年龄\n> 老号有巨大的容错空间。2023年的号明显更高\n> 分数随时间增长，但很慢\n\n其他\n> Windows和macOS没区别。Linux会扣分\n> 时区和语言基本不影响。不会因为北京时间就封号\n> 跟Claude说自己是中国人没问题，记忆不会触发封号\n> 大量使用Fable会扣分\n> 升级Max大概率进入观察期，除非是高权重老号\n\n观察期和封号\n> 接近阈值时账号可能进入观察期。典型特征是掉登录\n> 观察期继续扣分就会封号\n> 高分号可以扛过多次观察期\n\n关注我，拆解你每天在用的服务背后到底怎么运作的",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 148
+  "bookmarked_order": 149
  },
  {
   "id": "2115293730941067637",
@@ -1947,7 +1960,7 @@
   "author_name": "真白大小姐",
   "text": "Claude风控天机泄露😱\n\n1. Claude 的风控是积分制：注册时会先给账号打分，之后根据行为加分或减分，低于一定分值就会直接封号（很少加分）。\n\n2. 注册：邮箱和 IP 的权重最高。IP 不一定要家宽，但一定要干净，例如自建 IP。Gmail 已经不是最优选，他们现在使用的是一些其他高权重邮箱。注册时直接弹 KYC 的账号可以直接放弃。注册环节很重要，否则后续稍有高危行为就可能直接封号。使用手机 App 注册会加分。\n\n3. 支付：刚注册就订阅会减分，直接订阅 Max 会大幅减分，最好间隔一两天再订阅 Pro。订阅时弹出 KYC 意味着账号处于考察期，但不一定会封；简而言之，A 社想先看 KYC 结果再决定。KYC 使用中国护照没有问题，最大的问题是不能一人多扫；闲鱼上很多账号都属于这种情况，要小心。\n\n4. 注册后的 IP：最重要的是稳定，千万不要随便切换，尽可能一直使用同一个 IP；同样要求干净即可，不要求一定家宽，最好与注册 IP 一致。代理一定要开启全局模式并启用 TUN，这是重点。\n\n5. 老号：老号权重非常高，也就是积分很多，容错率更高。账号积分会随着账号寿命增加，不过 2023 年的老号才是显著更高。\n\n6. 使用：不要一上来就把周限额用完，尽量控制并平均使用；用量大的宁可开两个号轮换使用，也不要一次性用完。使用 CLI 和 Desktop 都可以，Desktop 似乎会少量加分。尽量少用网页端，最好只保留手机端和 Desktop 登录。\n\n7. 时区和语言基本不减分，或仅极少量减分，没必要特意调整。\n\n8. 高并发、反复提问同一个问题、频繁登录、频繁切换 IP 都会大幅减分。\n\n9. 手机端使用会少量加分。开启记忆功能会加分，甚至可能记忆文件越多分数越高。\n\n10. 支付方式为国外实体正规银行信用卡会加分，其次是 Google Play。Apple Pay 不了解；官方礼品卡不减分，但要注意来源是否为黑卡；虚拟卡直接绑定会减分。\n\n11. 到达斩杀线后可能进入观察期。例如及格线是 60 分，账号 55 分就进入观察；如果继续扣分直接掉到 40 分，就会直接封号。观察期的典型特征是掉登录。有的高权重号可能经历两三个观察期才被封。\n\n12. 多设备登录会大幅扣分，最好只在一台电脑上使用一个客户端。\n\n13. Windows 和 macOS 没什么区别，Linux 使用会减分。\n\n14. 跟 Claude 说自己是中国人也没事，不会因为记忆文件就封号。\n\n15. 充值 Credits 会加分，不过成本太高，尚未进行大量实验。\n\n16. 大量使用 Fable 会减分。\n\n17. 升级 Max 大概率会直接进入观察期，除非是积分特别多的高权重号。观察期内有减分行为，大概率会封号。\n\n18. 在工作时间使用不会扣分，不会出现因为使用北京时间就封号的情况。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 149
+  "bookmarked_order": 150
  },
  {
   "id": "2115457290795208868",
@@ -1960,7 +1973,7 @@
   "author_name": "路遥",
   "text": "裁判亲自下场改规则，这集我真看笑了。\n\n中国开源大模型刚组团冲进第一梯队，AA 连夜“优化”测试集：\n • Kimi：55 ➔ 46\n• DeepSeek：45 ➔ 32\n• GLM：45 ➔ 32\n• 小米 MiMo：46 ➔ 30\n\n国产全军覆没大跳水，反观 Claude Opus 5.5，愣是一分不掉稳坐钓鱼台。\n\n最绝的是什么？\n\nAnthropic 前脚刚递交 IPO 招股书，后脚榜单就准时“精准爆破”。 达里奥这是直接空降出题组当组长了吧？ 这世界上的巧合，果然都是明码标价的 🤡",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 150
+  "bookmarked_order": 151
  },
  {
   "id": "2115457225208865233",
@@ -1973,7 +1986,7 @@
   "author_name": "Chubby♨️",
   "text": "NVIDIA has released MotionBricks, an AI that generates character motion at a reported 15,000 frames per second with just 2ms latency on an RTX 5090.\n\nTrained on 350,000+ motion clips, it lets developers build new interactions for game characters and humanoid robots without 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 151
+  "bookmarked_order": 152
  },
  {
   "id": "2115367292200722674",
@@ -1986,7 +1999,7 @@
   "author_name": "huangserva",
   "text": "花几个月做的东西，就这么免费开源了！？\n\n真是活菩萨，先点一个star\n\n然后再好好研究👇🏻\nhttps://github.com/smithjohn78390/tongjiang-lab https://twitter.com/CopperForgeAI/status/2115311202876453351",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 152
+  "bookmarked_order": 153
  },
  {
   "id": "2115451017857036657",
@@ -1999,7 +2012,7 @@
   "author_name": "傅盛",
   "text": "谷歌Genie 4出来了，建模师看完估计要感叹：三年动画白学了！\n\n我觉得至少有四个方向值得关注：\n第一，游戏开发。一句话生成游戏场景，进去试玩，不满意现场改。\n第二，互动直播。观众现场提要求，主播眼前的虚拟世界跟着变化。\n第三，影视制作。导演直接进入模拟场景，换机位、调灯光、试拍摄效果。\n第四，机器人训练。在AI生成的不同环境里反复练习，再到现实中验证。\n\n虽然还处于早期，但传统3D软件和游戏引擎的制作流程、商业模式，可能真要重新洗牌了。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 153
+  "bookmarked_order": 154
  },
  {
   "id": "2115273222061015169",
@@ -2012,7 +2025,7 @@
   "author_name": "Ethan Mollick",
   "text": "Genie 4: \"Scene: A Victorian high tea. Character: A mouse in appropriate garb.\"\n\"A porcupine walks by\"\n\"The mouse grows wings\"\n\"The mouse flies to the teacup\"\nThis is realtime &amp; I can walk around freely.\n\nIt is glitchy, but also impossibly advanced compared to a couple years ago. 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 154
+  "bookmarked_order": 155
  },
  {
   "id": "2115056349235052776",
@@ -2025,7 +2038,7 @@
   "author_name": "seeco",
   "text": "Opus 5.5 is a motion designer now\n\nIt’s f*cking unreal…\n\nGive the PDF below to Opus 5.5 and watch it work.\n\nThen read the guide below, it’s the easiest way to get started. 「[图片/视频]」 https://twitter.com/seeconvm/status/2106096193235259564",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 155
+  "bookmarked_order": 156
  },
  {
   "id": "2115227933833113976",
@@ -2038,7 +2051,7 @@
   "author_name": "Kin",
   "text": "卧槽！谷歌刚发布了他们最新的世界模型 Genie 4，我用 @bot 做的官方宣传片的中文翻译字幕版来了！@GoogleDeepMind \n\nGenie 4 是一个逼真且实时可交互的世界模型：一张图、一句话，几秒钟就能生成一个你可以走进去、实时探索和重塑的世界！\n\n宣传片里能看到这些例子：\n- 给一张图就变成能逛的游戏世界（还带环境音）；\n- 自己挪镜头、改细节，世界跟着动；\n- 用文字描述一段体验，几秒后就变成可操控的角色闯进去；\n- 还能让机器人在虚拟世界里先练任务，以后再去真世界干活，谷歌这是要进军具身智能啊！\n\n本视频全程使用 Grok bot @bot 制作，仅用了数分钟完成的字幕烧录！",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 156
+  "bookmarked_order": 157
  },
  {
   "id": "2114743262565339148",
@@ -2051,7 +2064,7 @@
   "author_name": "Behnam Neyshabur",
   "text": "Introducing Fern, Mirendil’s first model: pretrained from scratch, with up to 10M tokens of context!\n\nThat’s ~0.5M lines of code (roughly Megatron-LM scale) or days of an agent’s work, all in context at once.\n\nIts first version, Fern 0.1, had a short round of post-training 🚢 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 157
+  "bookmarked_order": 158
  },
  {
   "id": "2114772789890588932",
@@ -2064,7 +2077,7 @@
   "author_name": "🚨 AI News | TestingCatalog",
   "text": "Meta is testing the Live Avatar feature for Muse on its desktop app.\n\nThis is what the new companion window will look like for now. It will also minimize automatically if you switch windows.\n\nMinty looks cool 🤢\n\n* The feature is still in development. 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 158
+  "bookmarked_order": 159
  },
  {
   "id": "2114753537188225229",
@@ -2077,7 +2090,7 @@
   "author_name": "Dharmvir",
   "text": "Me assembling all my Al agents 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 159
+  "bookmarked_order": 160
  },
  {
   "id": "2114712755290640530",
@@ -2090,7 +2103,7 @@
   "author_name": "鱼总聊AI",
   "text": "兄弟们，我把 X 上 2.8 万条商单扒了一遍，做成了一个工具：https://kolhunter.ai\n\n因为明天要出差去上海了，去之前，再三考虑，还是把这个折腾了好几个月的产品发布一下，虽然目前还不完美！\n\n起因很简单，我自己接商单这一年，发现品牌方找 X 博主基本靠感觉：看粉丝数、看别人推荐，至于博主接推广后数据到底怎么样，是否达到预期，很难说清楚，也几乎无法预测。\n\n所以我做了 KOL Hunter：\n\n它最大的特色就是根据博主的真实商单来做数据分析和匹配，有以下功能：\n\n1、粘贴你的产品链接，AI 自动分析产品，给你匹配内容对口的博主\n\n2、每个博主接过哪些品牌、最近一条推广的曝光和互动，都能看到\n\n3、X 官方「付费合作」标签的商单和 AI 推测的商单分开标，不混在一起\n\n数据库中目前中文博主数据最全，2,200 多位。英文还在补充中... ...\n\n目前免费版也能用，正在找第一批用户提意见，欢迎品牌方和各大MCN来试用。",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 160
+  "bookmarked_order": 161
  },
  {
   "id": "2114062937094823955",
@@ -2103,7 +2116,7 @@
   "author_name": "CapCut",
   "text": "We’re excited to announce our new CapCut plugin is coming soon to @ChatGPT at CapCutWorldLA.\n\nThe plugin brings CapCut's video editing and generation tools alongside ChatGPT. You can start with an idea in ChatGPT, bring it to life with the CapCut plugin right inside ChatGPT, then take your draft video to CapCut's web editor to refine, share and publish. \n\nBy bringing the CapCut product you already love and use in ChatGPT, we're making content creation more seamless and efficient.",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 161
+  "bookmarked_order": 162
  },
  {
   "id": "2114451669811372151",
@@ -2116,7 +2129,7 @@
   "author_name": "Chubby♨️",
   "text": "Quick reminder: Anthropic is planning its IPO for around November 9th. This means it's very likely they'll release Fable 5.5 next week to maximize the IPO valuation that follows shortly after.\n\nOpenAI, of course, won't be far behind and will counter this, although currently only Terra 6.1 is rumored. So yeah, next week could be pretty significant.",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 162
+  "bookmarked_order": 163
  },
  {
   "id": "2114545217407963524",
@@ -2129,7 +2142,7 @@
   "author_name": "karminski-牙医",
   "text": "BOSS直聘刚发了个 Nanbeige4.3-33B\n\n说实话我在HuggingFace上刚刷到的时候还以为是个欧洲模型, 硬是没读出来 Nanbeige 是啥, 搜了下发现其实是 BOSS 直聘的大语言模型实验室, 叫南北阁.\n\n这次发布的 33B Dense 版本特别优化了模型的Agent能力, 我给大家做了个对比chart, 哪个面积大哪个就更强, 从Agent分数上来看, 甚至比Qwen3.8-27B 还要高. 当然其它的诸如写代码能力就差一些了.\n\n它们之前8月份也发过 Nanbeige4.2, 是完全的自研架构 Looped Transformer, 而这次则用了非常保守的标准 llama 架构, 就是全注意力+GQA. 这也意味着, 这个模型推理起来还是很吃内存的. 以及只能用外置MTP加速了. 另外长上下文方案可能也比较糙, 模型上来就支持512K上下文, 但是没有配置动态 YaRN 或复杂的 RoPE 压缩算法. 就是直接把旋转位置编码的基数(rope_theta)调到了1.2亿来支持.\n\n当然这么搞也是有好处的, 首先就是架构很简单, 几乎所有推理引擎都能跑, 其次官方的定位是教师模型, 所以估计后续会发布一些小的蒸馏模型供实际使用. (目前还没发). 等它们发布了我有空给大家来个10B以下小模型横评.\n\n#Nanbeige #boss直聘",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 163
+  "bookmarked_order": 164
  },
  {
   "id": "2114159223240306889",
@@ -2142,7 +2155,7 @@
   "author_name": "啊东不上班",
   "text": "最近用ai做小红书有点小心得了，小小分享一下给朋友们，后面再整一篇干货出来。\n\n首先是在你的电脑上搞一个ai，来到这里的应该都懂，不是网页版聊天的，是那些能干活的，什么workbuddy，codex，claude code都可以，不用局限于什么国内国际模型，现在ds模型能力已经足以赚点生活费了。\n\n第二，直接去告诉ai，说你要做小红书，后面需要变现，最简单的方式是虚拟资料售卖，现在需要有账号定位，素材库，笔记风格模板，出稿，复盘，已经复盘后的数据回流到素材库和风格模板。整体要可以持续迭代更新的。但是你不知道怎么做，需要ai用苏格拉底式的方式，和你一起把所有环节一个个讨论清楚，最后形成一个闭环的工作流。\n\n第三，上面步骤完成后，ai应该就会初步形成这种工作流。\n\n最后，就是每天的日常维护，把日常素材发给ai，把每天刷到同类账号爆款笔记发给ai，发布出稿笔记，让ai复盘",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 164
+  "bookmarked_order": 165
  },
  {
   "id": "2114371509691314415",
@@ -2155,7 +2168,7 @@
   "author_name": "Pankaj Kumar",
   "text": "GPT-7 leaks: Codenamed \"Bel\"\n\n- OpenAI's next flagship model is codenamed Bel, mosttly GPT-6.5 or GPT-7\n- In a recent post, OpenAI revealed that a model escaped its isolated training environment through a DNS misconfiguration, forcing a pause in frontier training\n- Training resumed on October 1 after security improvements, which are likely part of Bel's development\n- The more powerful these models become, the more security they need. Even isolated environments aren't enough when models find ways to escape them\n- Remember Anthropic's Mythos? Many people initially thought the security concerns were just IPO hype, but now we are seeing similar concerns with Bel\n- OpenAI is reserving substantial compute for continuous security testing, which can affect Bel's launch timeline\n\nBel is expected to have 10T+ parameters and can arrive by the end of this year, but these security challenges may delay its release",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 165
+  "bookmarked_order": 166
  },
  {
   "id": "2113650413170049529",
@@ -2167,19 +2180,6 @@
   "author_username": "AlchainHust",
   "author_name": "花叔",
   "text": "https://x.com/",
-  "first_seen_at": "2026-11-10",
-  "bookmarked_order": 166
- },
- {
-  "id": "2113840258597142862",
-  "url": "https://x.com/mylifcc/status/2113840258597142862",
-  "title": "Kimi宣发话术模板被公开",
-  "summary": "作者称有博主拒绝Kimi宣发要求后，又因评论被要求删帖而把官方话术公开，内容包括把模型包装成更便宜的开源版Opus 5.5、以及中美差距只剩一个月等说法。",
-  "category": "行业观察",
-  "created_at": "2026-10-24T03:49:25.000Z",
-  "author_username": "mylifcc",
-  "author_name": "lifcc",
-  "text": "Kimi宣发翻车了，老哥拒绝了Kimi的要求，之后去评论其他宣发，被私信要求删掉评论，结果老哥直接起跳。把Kimi宣发内容都泄露了\n\nkimi官方的话术模板：把模型包装成「便宜 5 倍的开源版 Opus 5.5」「中国让所有人免费用上 Opus 5.5」「中美前沿模型差距已经缩到一个月」 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
   "bookmarked_order": 167
  },
@@ -3874,6 +3874,34 @@
   "bookmarked_order": 297
  },
  {
+  "id": "2116063844347130088",
+  "url": "https://x.com/mad_dogdebt/status/2116063844347130088",
+  "title": "虚拟大学人设账号如何涨流变现",
+  "summary": "作者拆解一个叫“汉江大学”的成人向AI Instagram账号：用虚构校园监控故事拉流，再导向角色聊天和订阅，并给出了粉丝和播放量等公开数据。",
+  "category": "起号变现",
+  "created_at": "2026-10-30T07:05:09.000Z",
+  "author_username": "mad_dogdebt",
+  "author_name": "빚갚는미친개",
+  "text": "가상의 대학교 세계관을 만들어 대박 난 성인 AI 인스타 계정.\n\n계정 이름은 ‘한강대학교’.\n\n실제로 존재하지 않는 가상의 대학교를 만들어 놓고, 그 안에서 벌어지는 대학생들의 이야기를 CCTV 영상처럼 보여주는 계정임.\n\n근데 이게 존나 영리한 게,\n\n1. 콘텐츠 자체가 인간의 호기심과 상상력을 자극함. 복도, 동아리방, 청소도구실 등에서 벌어지는 아슬아슬한 상황을 CCTV로 엿보는 듯한 구도임. 당연히 전부 AI로 제작한 영상.\n\n2. 트래픽은 그냥 미쳤음. 팔로워 1.7만 명에 릴스 조회수는 기본 수백만. 1,285만, 1,122만, 889만 조회수 영상까지 있음. 팔로워 대비 조회수가 말도 안 되는 수준임 ㄷㄷ.\n\n3. 수익화 구조도 영리함. 이렇게 모은 트래픽을 프로필의 탑툰 AI 캐릭터 채팅 서비스로 연결함. 거기에 인스타 구독 기능까지 활용해서 구독자 전용 콘텐츠도 판매하는 구조. 광고 제휴 수익과 구독 수익을 동시에 노리는 셈임.\n\n4. 댓글 반응은 웃긴게 AI 콘텐츠라고 명시돼 있는데도 실제 촬영 영상처럼 받아들이는 사람들이 보임. 그만큼 CCTV 특유의 구도와 연출이 현실감을 만들어낸다는 이야기.\n\n5. 심지어 조회수만 뽑고 끝나는 것도 아님. 성인 콘텐츠에 관심 있는 시청자를 모아서 관련 AI 채팅 서비스와 유료 구독으로 연결함.\n\nAi와 성인시장의 조합은 갈수록 커질것 같음.\n상상력이 실사화 되는 시대니까",
+  "first_seen_at": "2026-11-10",
+  "bookmarked_order": 298,
+  "removed_at": "2026-12-06"
+ },
+ {
+  "id": "2113840258597142862",
+  "url": "https://x.com/mylifcc/status/2113840258597142862",
+  "title": "Kimi宣发话术模板被公开",
+  "summary": "作者称有博主拒绝Kimi宣发要求后，又因评论被要求删帖而把官方话术公开，内容包括把模型包装成更便宜的开源版Opus 5.5、以及中美差距只剩一个月等说法。",
+  "category": "行业观察",
+  "created_at": "2026-10-24T03:49:25.000Z",
+  "author_username": "mylifcc",
+  "author_name": "lifcc",
+  "text": "Kimi宣发翻车了，老哥拒绝了Kimi的要求，之后去评论其他宣发，被私信要求删掉评论，结果老哥直接起跳。把Kimi宣发内容都泄露了\n\nkimi官方的话术模板：把模型包装成「便宜 5 倍的开源版 Opus 5.5」「中国让所有人免费用上 Opus 5.5」「中美前沿模型差距已经缩到一个月」 「[图片/视频]」",
+  "first_seen_at": "2026-11-10",
+  "bookmarked_order": 299,
+  "removed_at": "2026-12-06"
+ },
+ {
   "id": "2118262290726420622",
   "url": "https://x.com/blackout_kr/status/2118262290726420622",
   "title": "一组图看Cosplay圈近况",
@@ -3884,7 +3912,7 @@
   "author_name": "블랙아웃",
   "text": "코스프레 업계 근황 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 298,
+  "bookmarked_order": 300,
   "removed_at": "2026-11-30"
  },
  {
@@ -3898,7 +3926,7 @@
   "author_name": "高松燈全肯定码农",
   "text": "我宣布这个海报是国模里做的最好的\n顺带着教了用户qwen到底咋读 https://twitter.com/alibaba_qwen/status/2118674834632978755",
   "first_seen_at": "2026-11-11",
-  "bookmarked_order": 299,
+  "bookmarked_order": 301,
   "removed_at": "2026-11-28"
  },
  {
@@ -3912,7 +3940,7 @@
   "author_name": "宝玉",
   "text": "发布 baoyu-design v2，完整的把 Claude Design、Claude Slides 和 Claude Dashboard 移植过来了，和原版体验几乎一致（除了没有评论功能），可以运行在任何 Agent 任何模型，不再依赖于 Claude Artifacts。\n\n完全开源：https://github.com/jimliu/baoyu-design 「[图片/视频]」",
   "first_seen_at": "2026-11-10",
-  "bookmarked_order": 300,
+  "bookmarked_order": 302,
   "removed_at": "2026-11-15"
  }
 ]

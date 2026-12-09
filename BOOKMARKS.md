@@ -2,27 +2,33 @@
 
 在线浏览（分类筛选、全文搜索）：**https://jxshow.github.io/xshelf/**
 
-共 **303** 条书签，最后更新：2026-12-08 09:09（Asia/Shanghai）
+共 **314** 条书签，最后更新：2026-12-09 09:04（Asia/Shanghai）
 
 这个文件由 `scripts/gen_list.py` 生成，不要手改。
 
 ## 目录
 
-- [视频动效](#cat-0) — 85 条
-- [模型动态](#cat-1) — 59 条
-- [其他](#cat-2) — 37 条
-- [起号变现](#cat-3) — 30 条
-- [Agent工具](#cat-4) — 29 条
-- [开源项目](#cat-5) — 24 条
+- [视频动效](#cat-0) — 87 条
+- [模型动态](#cat-1) — 60 条
+- [其他](#cat-2) — 39 条
+- [起号变现](#cat-3) — 31 条
+- [Agent工具](#cat-4) — 30 条
+- [开源项目](#cat-5) — 25 条
 - [行业观察](#cat-6) — 24 条
-- [提示词创作](#cat-7) — 15 条
+- [提示词创作](#cat-7) — 18 条
 
 <a id="cat-0"></a>
 
-## 视频动效（85）
+## 视频动效（87）
 
+- **[Orca里跑AIGC视频工作流](https://x.com/tanglele0318/status/2130304376246092250)** — 作者在 Orca 里建了一个 AIGC 视频创作大师 Bot 来跑视频工作流，从文案、分镜、静帧、试跑、配乐、生视频、合成到用 ffprobe 等核验，搭配 Antigravity agy、Google Flow、Gemini API 和 FFmpeg，觉得很好用。  
+  @tanglele0318 · 2026-12-08
+- **[Gemini做出苹果风UI动效](https://x.com/VaneAILab/status/2130228591401251178)** — X 长文复盘作者用 Gemini 4 Neon 做苹果 Liquid Glass 风格 UI 动效视频的过程：第一版堆满霓虹和装饰，第二版先让模型学参考网站、把感觉写成色值和弹簧参数、说清不要什么、先截帧再渲染，并附上三步可复制的提示词。  
+  @VaneAILab · 2026-12-08
 - **[Antigravity自动剪视频组合](https://x.com/wei_xiao65473/status/2129944419789144065)** — 作者用 Antigravity 自动化剪视频，试过多种工具和模型后，认为 neon、HyperFrames 加 VoxCPM2 是最佳组合，再用 mlx-whisper 把声音和动画对齐，效果好到不再打开剪映和 FCP。  
   @wei\_xiao65473 · 2026-12-07
+- **[Tripo水月观音3D建模教程](https://x.com/sgwer73/status/2129523752644100415)** — 作者推荐 Tripo 官方免费的 UE5 实时渲染「水月观音」教程：先在 2D 阶段用三视图锁定比例，Tripo H3.1 一分钟出 200 万面灰模，自动重拓扑减到 15 万面、2 分钟出 4K 贴图，再进 UE5 打光出片，适合做 3D 和影视的人。  
+  @sgwer73 · 2026-12-06
 - **[让AI做出设计师级UI动效](https://x.com/VaneAILab/status/2129450720747466978)** — X 长文介绍作者做的 UI 动效库 dinggao（定稿），分析 AI 生成界面为何千篇一律，给出一份 UI 动效设计规范和 5 条设计判断，并说明如何把库里的 AI 复刻包复制给 Gemini 等工具。  
   @VaneAILab · 2026-12-06
 - **[用Opus5.5做中国宣传片](https://x.com/AndyL5cc/status/2128829087271797029)** — 作者用 Opus 5.5 做了一版关于中国的宣传片，并配视频展示效果。  
@@ -67,8 +73,6 @@
   @Gorden\_Sun · 2026-11-10
 - **[Fable在Blender里做出骑车鹈鹕](https://x.com/themianoo/status/2120042064666882266)** — 作者用Fable 5.2全程不打开软件界面，写约4800行Python在Blender里生成一只骑自行车的鹈鹕，444帧在RTX 5080上渲染56分钟，光影和加速细节都做出来了。  
   @themianoo · 2026-11-10
-- **[Fable 5.2半小时做出惊艳成片](https://x.com/AndyL5cc/status/2120000034179830230)** — 作者建议研究用Fable 5.2做视频起号，并提到有人搭配几个Opus 5.5子代理，半小时就做出了质感很强的代码生视频。  
-  @AndyL5cc · 2026-11-10
 - **[用Fable做出幼儿英语启蒙片](https://x.com/linxiaobei888/status/2119978892861829227)** — 作者用Claude Fable 5.2为3到6岁孩子做了一集英语启蒙动画，句型、画风和笑点都由模型定，画面用代码逐帧渲染，认为几乎零成本，适合给孩子磨耳朵或做垂直账号。  
   @linxiaobei888 · 2026-11-10
 - **[Hydrogen闪速版两三分钟出孔雀](https://x.com/SahilPanhotra/status/2118693455442641260)** — 作者用孔雀骑自行车测试 Gemini 4 Hydrogen（即 Flash 版），两三分钟就生成完整动画，羽毛、环境和动作都相当不错，虽有物理瑕疵，但让他更期待 Hydrogen 正式发布。  
@@ -194,8 +198,10 @@
 
 <a id="cat-1"></a>
 
-## 模型动态（59）
+## 模型动态（60）
 
+- **[鹈鹕骑车编年史回顾大模型进化](https://x.com/aura_uniiiii/status/2129949047926759508)** — 作者做了一部鹈鹕骑车编年史，用 60 秒回顾 2024 到 2026 年 OpenAI、Anthropic 和 Google 三家大模型的进化历程，说有种在看人类科技发展纪录片的感觉。  
+  @aura\_uniiiii · 2026-12-07
 - **[Astra自写渲染器才出好动效](https://x.com/chetaslua/status/2127054490423767175)** — 作者认为 GPT-6.2 Astra 有审美，但直接让它做运动视频容易很水；改成让它自己写 Python/GL 渲染器再出运动设计，效果会好得多。  
   @chetaslua · 2026-11-29
 - **[Opus 5.6两小时纯代码建世界](https://x.com/Ainthropos/status/2127051476904063206)** — 作者展示用 Claude Opus 5.6 在两小时内从零纯代码搭建出一个完整世界，没有使用任何外部素材，只消耗了当周额度的 1%。  
@@ -317,8 +323,12 @@
 
 <a id="cat-2"></a>
 
-## 其他（37）
+## 其他（39）
 
+- **[车企智驾开始收订阅费](https://x.com/ImYanBoss/status/2130293651943399780)** — 作者吐槽车企智驾收费：蔚来智驾每月 380 元、特斯拉 FSD 买断 6.4 万元、小鹏也准备 2027 年做订阅制；他质疑车、激光雷达和芯片都是车主买的，用这些硬件还要按月交钱，出了事故还得车主负责。  
+  @ImYanBoss · 2026-12-08
+- **[音乐平台疯狂收费的反噬](https://x.com/didengshengwu/status/2130102558022906345)** — 作者称 QQ 音乐、酷狗、网易云层层叠加会员收费后用户大量流失，腾讯音乐系两年流失 6400 万月活，汽水音乐和抖音听歌分流；网易云 2026 年三季度营收同比下滑 0.9%，认为疯狂收费丢掉了未来市场。  
+  @didengshengwu · 2026-12-08
 - **[跟着做了个摇骰子玩具](https://x.com/xin_pai88825/status/2128021486338494662)** — 作者看到 yetone 的摇圣杯觉得有趣，跟着做了一个摇骰子的小项目，并配视频展示效果。  
   @xin\_pai88825 · 2026-12-02
 - **[想买底座更好看的桌面摆件](https://x.com/kenw_2/status/2127122514673643933)** — 作者拍了一台顶部小屏、下方透明方块造景的桌面摆件，说如果底座再好看一点、价格别太贵，就愿意买单。  
@@ -396,8 +406,10 @@
 
 <a id="cat-3"></a>
 
-## 起号变现（30）
+## 起号变现（31）
 
+- **[两周310万播放的ins玩法](https://x.com/stark_nico99/status/2130260920714789129)** — 作者转述博主 Ben Zogby 的 Instagram 引流方法：用 Claude 插件批量发 Trial Reels，两周 30 条拿到 310 万播放、1.4 万涨粉和 1,341 个 App 新用户；做法是用 Remotion/HyperFrames 模板配合 Claude Code 量产无真人 UI 动效片，再把播放数据喂回 Claude 优化，适合独立开发者和小团队。  
+  @stark\_nico99 · 2026-12-08
 - **[叶师傅靠视频和Gemini出圈](https://x.com/KinGao476942/status/2129797754100883696)** — Kin 称叶师傅 @leaf\_sanren 是近期推特中文圈涨粉最快的人，靠做视频和 Gemini 4 系列不断出圈，再次印证做账号要重视视频创作。  
   @KinGao476942 · 2026-12-07
 - **[第一时间试用老王工作台](https://x.com/xilo2991/status/2127959453257564555)** — 作者第一时间用上了产品经理老王霸刚推出的自媒体工作台，并说会先给朋友们试试。  
@@ -461,8 +473,10 @@
 
 <a id="cat-4"></a>
 
-## Agent工具（29）
+## Agent工具（30）
 
+- **[Mira从0到1保姆级教程](https://x.com/chasen_liao/status/2129877613208625621)** — X 长文是作者写的 Mira 保姆级教程：他被 Orca 的 session 管理劝退，改用像「很多 Bot 当员工的飞书」的 Mira，站在老板视角派活和验收；教程覆盖全平台安装、免费接入自己的账号、Bot 派活、会话控场、GitHub Issue 派活、多引擎混编和手机远程遥控，适合同时推进多个 AI 编程任务的人。  
+  @chasen\_liao · 2026-12-07
 - **[新葡京Harness被称最佳](https://x.com/chunxiangai/status/2122275682407403768)** — 用短视频调侃“新葡京 Harness”是目前最好的 Agent Harness。  
   @chunxiangai · 2026-11-16
 - **[8路Agent活剥T3 Code](https://x.com/chunxiangai/status/2121502422770348237)** — 作者配视频，展示 8 路 Agent 同时“活剥” T3 Code 的工作场面，看起来很有压迫感。  
@@ -524,8 +538,10 @@
 
 <a id="cat-5"></a>
 
-## 开源项目（24）
+## 开源项目（25）
 
+- **[十五个AI创作开源仓库](https://x.com/woodxbt/status/2130074973821669682)** — 作者列出 15 个 GitHub 仓库，覆盖 3D、机械、标志、字体、物理和视频，包括后台跑 Blender 的 sculta、logo-design-skill、tldraw、Manim、matter-js、filmcraft、HyperFrames 和 Remotion，称适合 Fable 5.2 和 Opus 5.5 用户。  
+  @woodxbt · 2026-12-08
 - **[16个仓库做出不像AI的视频](https://x.com/woodxbt/status/2127862827880771719)** — 作者列出 16 个 GitHub 仓库，覆盖剪辑、设计、讲解、3D 和导出，说搭配 Fable 5.2 和 Opus 5.5 能做出看不出 AI 痕迹的视频。  
   @woodxbt · 2026-12-02
 - **[7个开源仓库做膝关节仿真](https://x.com/AYi_AInotes/status/2126975557086646617)** — 结合 Claude Opus 5.5 做出的膝关节运动学动画，整理从手机捕捉到软骨压力仿真的 7 个开源仓库，并提醒只适合训练参考，不能替代临床诊断。  
@@ -630,8 +646,14 @@
 
 <a id="cat-7"></a>
 
-## 提示词创作（15）
+## 提示词创作（18）
 
+- **[130个UI/UX专业术语](https://x.com/VaneAILab/status/2130259942645100819)** — 作者整理 130 个影响产品高级感的 UI/UX 专业术语，分操作手感、动效、状态管理、架构、认知、导航、视觉感知、人体工学、排版、无障碍、AI 交互和容错等 13 组，认为学会这些词写提示词、做产品，质感会比别人高一档。  
+  @VaneAILab · 2026-12-08
+- **[六个小众AI设计网站](https://x.com/nikosolenne/status/2130065879308378510)** — 作者用西班牙语推荐六个少有人知道的设计网站：MotionSites 的 1000 多条 3D 网站提示词、CTA Gallery、免费商用字体站 Fontshare、Footer Design、浏览器里用 AI 改设计的 MotionSites Studio，以及微交互合集 60fps。  
+  @nikosolenne · 2026-12-08
+- **[五个UI设计资源站](https://x.com/maxinspo/status/2130024355744870857)** — 作者给 UI/UX 设计师整理五个资源站：Scrolltide 有 600 多条 3D 与滚动网站提示词和 200 多个组件，Scrollshaders 有 117 个动画着色器，另有 Footer Design、CTA Gallery 和 Affect UI 的 React/shadcn 组件。  
+  @maxinspo · 2026-12-08
 - **[五个AI设计网站资源](https://x.com/viktoroddy/status/2127185310090219567)** — 整理五个做 AI 网站设计时常用的资源：MotionSites 提示词和在线编辑器、Godly 与 Land-book 的灵感站，以及查品牌字体的 Font in Logo。  
   @viktoroddy · 2026-11-30
 - **[Scrolltide三维滚动站资源](https://x.com/himanshubuildss/status/2126999813715894391)** — 作者从一百多个 vibe coding 资源里留下 Scrolltide：六百多条三维与滚动动画网站提示词，另有二百多个现成组件和二百多个动画着色器，可直接交给 AI 做网站。  

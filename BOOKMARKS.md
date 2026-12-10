@@ -2,29 +2,39 @@
 
 在线浏览（分类筛选、全文搜索）：**https://jxshow.github.io/xshelf/**
 
-共 **314** 条书签，最后更新：2026-12-09 09:04（Asia/Shanghai）
+共 **324** 条书签，最后更新：2026-12-10 09:03（Asia/Shanghai）
 
 这个文件由 `scripts/gen_list.py` 生成，不要手改。
 
 ## 目录
 
-- [视频动效](#cat-0) — 87 条
-- [模型动态](#cat-1) — 60 条
-- [其他](#cat-2) — 39 条
+- [视频动效](#cat-0) — 92 条
+- [模型动态](#cat-1) — 62 条
+- [其他](#cat-2) — 41 条
 - [起号变现](#cat-3) — 31 条
 - [Agent工具](#cat-4) — 30 条
-- [开源项目](#cat-5) — 25 条
+- [开源项目](#cat-5) — 26 条
 - [行业观察](#cat-6) — 24 条
 - [提示词创作](#cat-7) — 18 条
 
 <a id="cat-0"></a>
 
-## 视频动效（87）
+## 视频动效（92）
 
+- **[Banana 3配Neon视频效果](https://x.com/guanmo_ai/status/2130535411789275416)** — 观默展示 Nano Banana 3 和 Gemini 4 Neon 搭配生成的视频效果，称两者是绝配，适合想看这两个模型组合出片效果的人。  
+  @guanmo\_ai · 2026-12-09
 - **[Orca里跑AIGC视频工作流](https://x.com/tanglele0318/status/2130304376246092250)** — 作者在 Orca 里建了一个 AIGC 视频创作大师 Bot 来跑视频工作流，从文案、分镜、静帧、试跑、配乐、生视频、合成到用 ffprobe 等核验，搭配 Antigravity agy、Google Flow、Gemini API 和 FFmpeg，觉得很好用。  
   @tanglele0318 · 2026-12-08
+- **[HappyWan做混媒动画测试](https://x.com/Artedeingenio/status/2130281775704523129)** — OscarAI 用自己标志性的混合媒介动画风格测试 HappyWan，在 Runway 上做出 45 秒的动画，认为效果很棒。  
+  @Artedeingenio · 2026-12-08
+- **[影院选座APP微动效风格稿](https://x.com/ianneo_ai/status/2130250510137704896)** — Ian 放出影院选座 APP 风格稿的微动效版本，并引用了此前的原风格稿，适合参考 UI 动效设计。  
+  @ianneo\_ai · 2026-12-08
 - **[Gemini做出苹果风UI动效](https://x.com/VaneAILab/status/2130228591401251178)** — X 长文复盘作者用 Gemini 4 Neon 做苹果 Liquid Glass 风格 UI 动效视频的过程：第一版堆满霓虹和装饰，第二版先让模型学参考网站、把感觉写成色值和弹簧参数、说清不要什么、先截帧再渲染，并附上三步可复制的提示词。  
   @VaneAILab · 2026-12-08
+- **[Sonnet 5.6纯3js做风暴场景](https://x.com/camperaigg/status/2130214798994370811)** — camper 让 Sonnet 5.6/Next 用纯 Three.js 生成一段逼近的风暴场景，效果像《星际穿越》开头；一个提示词、耗时 99 分钟、花费 10.98 美元，适合关注 AI 生成 3D 动效的人。  
+  @camperaigg · 2026-12-08
+- **[用Claude剪视频的实战工作流](https://x.com/FinanceYF5/status/2130207561597268436)** — AI Will 转发一套 AI 视频剪辑实战方法，来自视频累计超过 20 亿次自然播放的创作者：包括 Claude 使用技巧、Markdown 配置文件和完整剪辑工作流，重点是给 AI 制定剪辑规则，让它掌握一套可复用的剪辑方法。  
+  @FinanceYF5 · 2026-12-08
 - **[Antigravity自动剪视频组合](https://x.com/wei_xiao65473/status/2129944419789144065)** — 作者用 Antigravity 自动化剪视频，试过多种工具和模型后，认为 neon、HyperFrames 加 VoxCPM2 是最佳组合，再用 mlx-whisper 把声音和动画对齐，效果好到不再打开剪映和 FCP。  
   @wei\_xiao65473 · 2026-12-07
 - **[Tripo水月观音3D建模教程](https://x.com/sgwer73/status/2129523752644100415)** — 作者推荐 Tripo 官方免费的 UE5 实时渲染「水月观音」教程：先在 2D 阶段用三视图锁定比例，Tripo H3.1 一分钟出 200 万面灰模，自动重拓扑减到 15 万面、2 分钟出 4K 贴图，再进 UE5 打光出片，适合做 3D 和影视的人。  
@@ -198,8 +208,12 @@
 
 <a id="cat-1"></a>
 
-## 模型动态（60）
+## 模型动态（62）
 
+- **[实测Banana 3后仍续费Plus](https://x.com/cgnot996/status/2130481144722493815)** — 铁柱AGI 的 X 长文实测对比 Google Nano Banana 3 和 OpenAI GPT-Image 2.6：审美上仍更喜欢 GPT-Image 2.6，但 Banana 3 的矢量 SVG、图层拆解、精准改图等新特性很有生产力潜力，结论是一个管审美上限、一个管生产效率。  
+  @cgnot996 · 2026-12-09
+- **[灰测Gemini 4 Krypton](https://x.com/ZondarkAI/status/2130165779635286437)** — Zondark 灰测到 Gemini 4 Krypton，让它做点抽象的东西来测抽象能力，模型思考了十几分钟后给出的结果配图展示。  
+  @ZondarkAI · 2026-12-08
 - **[鹈鹕骑车编年史回顾大模型进化](https://x.com/aura_uniiiii/status/2129949047926759508)** — 作者做了一部鹈鹕骑车编年史，用 60 秒回顾 2024 到 2026 年 OpenAI、Anthropic 和 Google 三家大模型的进化历程，说有种在看人类科技发展纪录片的感觉。  
   @aura\_uniiiii · 2026-12-07
 - **[Astra自写渲染器才出好动效](https://x.com/chetaslua/status/2127054490423767175)** — 作者认为 GPT-6.2 Astra 有审美，但直接让它做运动视频容易很水；改成让它自己写 Python/GL 渲染器再出运动设计，效果会好得多。  
@@ -323,10 +337,14 @@
 
 <a id="cat-2"></a>
 
-## 其他（39）
+## 其他（41）
 
+- **[中兴F50刷OpenWrt做纯净热点](https://x.com/hackerxiao/status/2130352947586535859)** — Starry 分享 Claude Code 防封号的网络方案：买一台中兴 F50 插入小白卡，让 Gemini 4 帮忙刷入 OpenWrt，再把 dtcpay 的 eSIM 写入小白卡，让 F50 的热点 WiFi 变成纯净家宽。  
+  @hackerxiao · 2026-12-09
 - **[车企智驾开始收订阅费](https://x.com/ImYanBoss/status/2130293651943399780)** — 作者吐槽车企智驾收费：蔚来智驾每月 380 元、特斯拉 FSD 买断 6.4 万元、小鹏也准备 2027 年做订阅制；他质疑车、激光雷达和芯片都是车主买的，用这些硬件还要按月交钱，出了事故还得车主负责。  
   @ImYanBoss · 2026-12-08
+- **[AI大模型精神状态大赏](https://x.com/Tz_2022/status/2130276165017387113)** — Tz 发了一段「AI 大模型精神状态大赏」的视频合集，偏娱乐向的模型表现展示。  
+  @Tz\_2022 · 2026-12-08
 - **[音乐平台疯狂收费的反噬](https://x.com/didengshengwu/status/2130102558022906345)** — 作者称 QQ 音乐、酷狗、网易云层层叠加会员收费后用户大量流失，腾讯音乐系两年流失 6400 万月活，汽水音乐和抖音听歌分流；网易云 2026 年三季度营收同比下滑 0.9%，认为疯狂收费丢掉了未来市场。  
   @didengshengwu · 2026-12-08
 - **[跟着做了个摇骰子玩具](https://x.com/xin_pai88825/status/2128021486338494662)** — 作者看到 yetone 的摇圣杯觉得有趣，跟着做了一个摇骰子的小项目，并配视频展示效果。  
@@ -538,8 +556,10 @@
 
 <a id="cat-5"></a>
 
-## 开源项目（25）
+## 开源项目（26）
 
+- **[谷歌开源视差网站Skill](https://x.com/awe0_io/status/2130556325046411535)** — 阿零介绍 Google 发布 Nano Banana 3 时顺手开源的 nano-banana-parallax Skill：利用透明背景和图层分离自动生成前景、中景、背景，接入 Gemini API 就能让编程 Agent 一键生成多层视差滚动的沉浸式网站，附安装命令和 GitHub 地址。  
+  @awe0\_io · 2026-12-09
 - **[十五个AI创作开源仓库](https://x.com/woodxbt/status/2130074973821669682)** — 作者列出 15 个 GitHub 仓库，覆盖 3D、机械、标志、字体、物理和视频，包括后台跑 Blender 的 sculta、logo-design-skill、tldraw、Manim、matter-js、filmcraft、HyperFrames 和 Remotion，称适合 Fable 5.2 和 Opus 5.5 用户。  
   @woodxbt · 2026-12-08
 - **[16个仓库做出不像AI的视频](https://x.com/woodxbt/status/2127862827880771719)** — 作者列出 16 个 GitHub 仓库，覆盖剪辑、设计、讲解、3D 和导出，说搭配 Fable 5.2 和 Opus 5.5 能做出看不出 AI 痕迹的视频。  

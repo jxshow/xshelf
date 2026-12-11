@@ -2,15 +2,15 @@
 
 在线浏览（分类筛选、全文搜索）：**https://jxshow.github.io/xshelf/**
 
-共 **324** 条书签，最后更新：2026-12-10 09:03（Asia/Shanghai）
+共 **325** 条书签，最后更新：2026-12-11 09:09（Asia/Shanghai）
 
 这个文件由 `scripts/gen_list.py` 生成，不要手改。
 
 ## 目录
 
-- [视频动效](#cat-0) — 92 条
+- [视频动效](#cat-0) — 94 条
 - [模型动态](#cat-1) — 62 条
-- [其他](#cat-2) — 41 条
+- [其他](#cat-2) — 40 条
 - [起号变现](#cat-3) — 31 条
 - [Agent工具](#cat-4) — 30 条
 - [开源项目](#cat-5) — 26 条
@@ -19,8 +19,12 @@
 
 <a id="cat-0"></a>
 
-## 视频动效（92）
+## 视频动效（94）
 
+- **[Sonnet 5.6代码做世界龟](https://x.com/cfenghub/status/2130797136509804690)** — CF长风展示 Sonnet 5.6 用一句话提示词、纯 Three.js 代码做出《世界龟坠入黑洞》：巨龟驮着雨林、沙漠、雪山和火山等场景，最后坠入黑洞，耗时 114 分钟、花费 8.95 美元，适合想看代码动画能做到什么程度的人。  
+  @cfenghub · 2026-12-10
+- **[Opus 5.6据称写出3D场景](https://x.com/mark_k/status/2130694335771353466)** — Mark Kretschmann 展示一个真实 3D 场景，称并非 AI 生成视频，据报由即将推出的 Claude Opus 5.6 编写，并认为渲染效果胜过不少 Unreal Engine 5 画面，适合关注模型三维编程能力的人。  
+  @mark\_k · 2026-12-10
 - **[Banana 3配Neon视频效果](https://x.com/guanmo_ai/status/2130535411789275416)** — 观默展示 Nano Banana 3 和 Gemini 4 Neon 搭配生成的视频效果，称两者是绝配，适合想看这两个模型组合出片效果的人。  
   @guanmo\_ai · 2026-12-09
 - **[Orca里跑AIGC视频工作流](https://x.com/tanglele0318/status/2130304376246092250)** — 作者在 Orca 里建了一个 AIGC 视频创作大师 Bot 来跑视频工作流，从文案、分镜、静帧、试跑、配乐、生视频、合成到用 ffprobe 等核验，搭配 Antigravity agy、Google Flow、Gemini API 和 FFmpeg，觉得很好用。  
@@ -337,7 +341,7 @@
 
 <a id="cat-2"></a>
 
-## 其他（41）
+## 其他（40）
 
 - **[中兴F50刷OpenWrt做纯净热点](https://x.com/hackerxiao/status/2130352947586535859)** — Starry 分享 Claude Code 防封号的网络方案：买一台中兴 F50 插入小白卡，让 Gemini 4 帮忙刷入 OpenWrt，再把 dtcpay 的 eSIM 写入小白卡，让 F50 的热点 WiFi 变成纯净家宽。  
   @hackerxiao · 2026-12-09
@@ -367,8 +371,6 @@
   @Vindicatorn · 2026-11-17
 - **[吐槽大妈式解决问题](https://x.com/realNyarime/status/2122275752184012944)** — 用一组配图吐槽“大妈式解决问题”让人比分手还难受，偏轻松吐槽向。  
   @realNyarime · 2026-11-16
-- **[配图询问推友都在哪些区域](https://x.com/Qiyaqiyoo/status/2118612680923840887)** — 作者发了一张配图，调侃自己还在给房东打工，同时向推友打听现在大家都分布在哪些区域。  
-  @Qiyaqiyoo · 2026-11-06
 - **[土区苹果内购或能低价开Ultra](https://x.com/Mashiro_0619/status/2117596257447555084)** — 作者声称土区Apple订阅里仍有未下架的历史促销，可用约410元开通Google AI Ultra 20X，并提醒这条路径可能随时被修。  
   @Mashiro\_0619 · 2026-11-03
 - **[他把已知技术组合做出意外效果](https://x.com/BeamManP/status/2117518092972724326)** — 作者用日文写道，虽然只是把已知技术组合在一起，但自己可能做出了意想不到的东西，并附上了演示画面。  
